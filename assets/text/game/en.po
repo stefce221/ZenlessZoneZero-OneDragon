@@ -251,7 +251,7 @@ msgstr ""
 
 #. screen_info/menu: 底部-仓库
 msgid "仓库"
-msgstr ""
+msgstr "Storage"
 
 #. game_data/coffee_data.yml: mission_type_name
 #. game_data/compendium_data.yml: mission_type_name
@@ -371,7 +371,7 @@ msgstr ""
 #. screen_info/lost_void_entry: 按钮-悬赏委托-全部领取
 #. ... +2
 msgid "全部领取"
-msgstr ""
+msgstr "Claim All"
 
 #. game_data/map_area.yml: area_name
 msgid "六分街"
@@ -1149,10 +1149,11 @@ msgstr ""
 msgid "旧都列车-腹地"
 msgstr ""
 
+# 游戏左上角显示当天星期的缩写 每天不同 用 | 分隔任一匹配
 #. screen_info/normal_world: 星期
 #. screen_info/normal_world_basic: 星期
 msgid "星期"
-msgstr ""
+msgstr "Mon.|Tue.|Wed.|Thu.|Fri.|Sat.|Sun."
 
 #. game_data/map_area.yml: area_name
 msgid "星环"
@@ -1174,7 +1175,7 @@ msgstr ""
 #. src/zzz_od/application/redemption_code/redemption_code_app.py:64
 #. src/zzz_od/operation/enter_game/switch_account.py:34
 msgid "更多"
-msgstr ""
+msgstr "More"
 
 #. screen_info/menu_more: 标题-更多功能
 msgid "更多功能"
@@ -1421,7 +1422,7 @@ msgstr ""
 
 #. screen_info/enter_game: 点击进入游戏
 msgid "点击进入游戏"
-msgstr ""
+msgstr "Press to Play"
 
 #. screen_info/coffee_shop: 点单
 #. screen_info/noodle_shop: 点单
@@ -1708,7 +1709,7 @@ msgstr ""
 
 #. screen_info/menu: 底部-绳网
 msgid "绳网"
-msgstr ""
+msgstr "Inter-Knot"
 
 #. screen_info/coupon: 绳网信用
 msgid "绳网信用"
@@ -2042,7 +2043,7 @@ msgstr ""
 #. screen_info/menu: 底部-邮件
 #. screen_info/menu: 邮件
 msgid "邮件"
-msgstr ""
+msgstr "Mail"
 
 #. screen_info/suibian_temple_yumchaxian: 按钮-邻里心愿
 msgid "邻里心愿"

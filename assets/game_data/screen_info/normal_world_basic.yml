@@ -53,7 +53,7 @@ area_list:
   pc_rect:
   - 201
   - 38
-  - 270
+  - 315
   - 86
   text: 星期
   lcs_percent: 0.5

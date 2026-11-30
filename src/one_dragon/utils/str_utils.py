@@ -10,6 +10,9 @@ _WITH_CHINESE_PATTERN = re.compile(r'[\u4e00-\u9fff]+')
 # 非中文文本匹配时 忽略的字符：空白和标点符号（保留字母、数字和中文）
 _NON_WORD_PATTERN = re.compile(r'[\W_]+', re.UNICODE)
 
+# 译文中分隔多个候选的符号 例如 Mon.|Tue.|Wed. 表示任一出现即算匹配
+_ALTERNATIVE_SEPARATOR: str = '|'
+
 # 非中文目标的 LCS 最低阈值。英文字母重复率高 低阈值容易误匹配 例如 Start 和 Store
 _LATIN_MIN_LCS_PERCENT: float = 0.7
 
@@ -100,6 +103,13 @@ def find_by_lcs(source: str, target: str, percent: float = 0.3,
         return False
 
     if _is_latin_mode() and not with_chinese(source):
+        # 译文可以用 | 分隔多个候选 任一匹配即可 例如星期在英文里每天不同 Mon.|Tue.|Wed.
+        if _ALTERNATIVE_SEPARATOR in source:
+            return any(
+                _find_latin_in_text(alt, target, percent)
+                for alt in source.split(_ALTERNATIVE_SEPARATOR)
+                if len(alt.strip()) > 0
+            )
         return _find_latin_in_text(source, target, percent)
 
     source_usage = source.lower() if ignore_case else source
