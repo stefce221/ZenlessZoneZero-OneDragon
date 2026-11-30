@@ -723,6 +723,12 @@ msgstr "Enterprise WeChat Proxy Address"
 msgid "游戏区服"
 msgstr "Game Server"
 
+msgid "游戏语言"
+msgstr "Game Language"
+
+msgid "游戏客户端显示的语言，用于文字识别"
+msgstr "Language the game client shows; used for text recognition"
+
 msgid "所有信息都明文保存在本地"
 msgstr "All information is saved locally in plain text"
 
