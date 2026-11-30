@@ -1,4 +1,3 @@
-import difflib
 import time
 from typing import ClassVar
 
@@ -13,7 +12,7 @@ from one_dragon.base.operation.operation_edge import node_from
 from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_notify import NotifyTiming, node_notify
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
-from one_dragon.utils import cv2_utils, str_utils
+from one_dragon.utils import cv2_utils, i18_utils, str_utils
 from one_dragon.utils.i18_utils import gt
 from zzz_od.application.charge_plan import charge_plan_const
 from zzz_od.application.coffee import coffee_app_const
@@ -176,22 +175,18 @@ class CoffeeApp(ZApplication):
 
         for lcs_percent in [0.8, 0.6, 0.4]:
             for coffee_name in to_choose_list:
-                results = difflib.get_close_matches(gt(coffee_name, 'game'), ocr_result_list, n=1)
+                results = str_utils.get_close_matches(gt(coffee_name, 'game'), ocr_result_list, n=1)
                 if results is None or len(results) == 0:
                     continue
 
                 if not str_utils.find_by_lcs(gt(coffee_name, 'game'), results[0], percent=lcs_percent):
                     continue
 
-                # 对于浓淡二字特殊判断
-                if coffee_name.find('浓') > -1 and results[0].find('浓') == -1:
-                    continue
-                if results[0].find('浓') > -1 and coffee_name.find('浓') == -1:
-                    continue
-
-                if coffee_name.find('淡') > -1 and results[0].find('淡') == -1:
-                    continue
-                if results[0].find('淡') > -1 and coffee_name.find('淡') == -1:
+                # 同一款咖啡有浓/淡版本 名字只差括号里的部分 需要两边一致
+                if i18_utils.get_game_lang() == 'zh':
+                    if not self._is_same_strength(coffee_name, results[0]):
+                        continue
+                elif not self._is_same_bracket_suffix(gt(coffee_name, 'game'), results[0]):
                     continue
 
                 mrl = mrl_list[ocr_result_list.index(results[0])]
@@ -301,6 +296,34 @@ class CoffeeApp(ZApplication):
             )
             return self.round_by_op_result(op.execute())
         return self.round_success('无需运行')
+
+    @staticmethod
+    def _is_same_strength(coffee_name: str, ocr_word: str) -> bool:
+        """
+        中文咖啡名中 浓/淡 只差一个字 需要两边一致才算同一款咖啡
+        :param coffee_name: 目标咖啡名
+        :param ocr_word: OCR 匹配到的文本
+        :return: 浓淡是否一致
+        """
+        return all((word in coffee_name) == (word in ocr_word) for word in ['浓', '淡'])
+
+    @staticmethod
+    def _is_same_bracket_suffix(coffee_name: str, ocr_word: str) -> bool:
+        """
+        非中文咖啡名中 浓/淡 版本体现在括号里 例如 X Blend (Light)
+        比较两边括号里的内容（忽略大小写和标点）
+        OCR 可能漏掉右括号 所以取左括号之后的全部内容
+        :param coffee_name: 翻译后的目标咖啡名
+        :param ocr_word: OCR 匹配到的文本
+        :return: 括号内容是否一致
+        """
+        def suffix(s: str) -> str:
+            for bracket in ['(', '（']:
+                idx = s.find(bracket)
+                if idx > -1:
+                    return str_utils.normalize_for_match(s[idx + 1:])
+            return ''
+        return suffix(coffee_name) == suffix(ocr_word)
 
 
 def __debug():

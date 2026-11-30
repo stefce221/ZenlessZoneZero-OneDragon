@@ -18,12 +18,16 @@ from qfluentwidgets import (
     ToolButton,
 )
 
-from one_dragon.base.config.game_account_config import GameRegionEnum
+from one_dragon.base.config.game_account_config import (
+    GameLanguageEnum,
+    GameRegionEnum,
+)
 from one_dragon.base.config.one_dragon_config import (
     OneDragonInstance,
     RunInOneDragonApp,
 )
 from one_dragon.base.operation.one_dragon_context import OneDragonContext
+from one_dragon.utils import i18_utils
 from one_dragon.utils.i18_utils import gt
 from one_dragon.utils.log_utils import log
 from one_dragon_qt.widgets.column import Column
@@ -272,6 +276,9 @@ class SettingInstanceInterface(VerticalScrollInterface):
         self.game_region_opt.init_with_adapter(
             self.ctx.game_account_config.get_prop_adapter("game_region")
         )
+        self.game_language_opt.init_with_adapter(
+            self.ctx.game_account_config.get_prop_adapter("game_language")
+        )
         self.game_account_opt.init_with_adapter(
             self.ctx.game_account_config.get_prop_adapter("account")
         )
@@ -333,6 +340,14 @@ class SettingInstanceInterface(VerticalScrollInterface):
         )
         self.game_region_opt.value_changed.connect(self.on_game_region_opt_changed)
         instance_settings_group.addSettingCard(self.game_region_opt)
+
+        self.game_language_opt = ComboBoxSettingCard(
+            icon=FluentIcon.LANGUAGE, title="游戏语言",
+            content="游戏客户端显示的语言，用于文字识别",
+            options_enum=GameLanguageEnum,
+        )
+        self.game_language_opt.value_changed.connect(self.on_game_language_opt_changed)
+        instance_settings_group.addSettingCard(self.game_language_opt)
 
         self.game_account_opt = TextSettingCard(
             icon=FluentIcon.PEOPLE,
@@ -450,3 +465,7 @@ class SettingInstanceInterface(VerticalScrollInterface):
     def on_game_region_opt_changed(self, _, value):
         self.set_ui_of_game_region(value)
         self.ctx.init_controller()
+
+    def on_game_language_opt_changed(self, _: int, value: str) -> None:
+        """切换游戏语言后 立即更新游戏文本的翻译语言"""
+        i18_utils.update_game_lang(value)

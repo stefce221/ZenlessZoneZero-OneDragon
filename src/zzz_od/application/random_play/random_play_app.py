@@ -1,4 +1,3 @@
-import difflib
 import time
 from typing import ClassVar
 
@@ -12,7 +11,7 @@ from one_dragon.base.operation.operation_edge import node_from
 from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_notify import NotifyTiming, node_notify
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
-from one_dragon.utils import cv2_utils
+from one_dragon.utils import cv2_utils, str_utils
 from one_dragon.utils.i18_utils import gt
 from one_dragon.utils.log_utils import log
 from zzz_od.application.random_play import random_play_const
@@ -274,7 +273,7 @@ class RandomPlayApp(ZApplication):
             part = cv2_utils.crop_image_only(self.last_screenshot, area.rect)
             ocr_result = self.ctx.ocr.run_ocr_single_line(part)
 
-            results = difflib.get_close_matches(ocr_result, target_list, n=1)
+            results = str_utils.get_close_matches(ocr_result, target_list, n=1)
 
             if results:
                 idx = target_list.index(results[0])
@@ -346,7 +345,7 @@ class RandomPlayApp(ZApplication):
             if mrl.max is None:
                 continue
 
-            results = difflib.get_close_matches(ocr_str, target_list, n=1)
+            results = str_utils.get_close_matches(ocr_str, target_list, n=1)
 
             if not results:
                 continue

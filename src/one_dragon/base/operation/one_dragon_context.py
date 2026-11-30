@@ -593,6 +593,9 @@ class OneDragonContext(ContextEventBus, OneDragonEnvContext):
             if prop in self.__dict__:
                 del self.__dict__[prop]
 
+        # 游戏文本的翻译语言跟随当前实例的游戏客户端语言
+        i18_utils.update_game_lang(self.game_account_config.game_language)
+
     def init_ocr(self) -> None:
         """
         初始化OCR

@@ -1,5 +1,2276 @@
+#
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. game_data/agent/soldier_11.yml: agent_name
+msgid "11号"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "404入口"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "404演播厅"
+msgstr ""
+
+#. screen_info/drive_disc_dismantle: 按钮-A及以下
+msgid "A及以下"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "HAND广场入口"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "HAND总部"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+#. game_data/map_area.yml: tp_list
+msgid "HIA俱乐部"
+msgstr ""
+
+#. screen_info/drive_disc_dismantle: 按钮-S及以下
+msgid "S及以下"
+msgstr ""
+
+#. screen_info/suibian_temple_yumchaxian: 按钮-游历
+msgid "[材料]游历-"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]中央制造区"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "[空洞]斯卡莫空洞"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]旧建筑群"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]昔丘"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]沉没回廊"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]港口工厂旧址"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]社区储运站"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]科研院旧址"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]粗加工中心"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]职工社区旧址"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "[空洞]航天城"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]航天科学站"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]轻松公寓"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]辉岭石矿场"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]辉瓷加工基地"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[空洞]青溟秘境"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "[管制区]布亚斯特"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[管制区]算枢局"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "[管制区]能源区"
+msgstr ""
+
+#. screen_info/suibian_temple_yumchaxian: 按钮-制造
+msgid "[获取]经营-制造"
+msgstr ""
+
+#. screen_info/enter_game: B服新-隐私政策提示
+msgid "bilibili游戏隐私政策提示"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "「征服者」"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "「提丰·重击者型」"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "「霸主侵蚀体·庞培」"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "丁尼"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "三Z设计工作室"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "上层区域"
+msgstr ""
+
+#. screen_info/random_play: 上架
+msgid "上架"
+msgstr ""
+
+#. screen_info/random_play: 上架筛选
+msgid "上架筛选"
+msgstr ""
+
+#. screen_info/combat_simulation: 下一步
+#. screen_info/common_deploy: 按钮-下一步
+#. screen_info/hdd: 下一步
+#. screen_info/hollow_zero_entry: 下一步
+#. screen_info/lost_void_entry: 按钮-下一步
+#. ... +3
+msgid "下一步"
+msgstr ""
+
+#. screen_info/shiyu_defense: 战斗结束-下一防线
+msgid "下一防线"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "下层区域"
+msgstr ""
+
+#. screen_info/random_play: 下架
+msgid "下架"
+msgstr ""
+
+#. screen_info/lost_void_gear: 不再提示
+msgid "不再提示"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/leave_random_zone.py:14
+msgid "不宜久留"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "不掩小铺"
+msgstr ""
+
+#. game_data/compendium_data.yml: category_name
+#. src/zzz_od/application/intel_board/intel_board_app.py:129
+#. src/zzz_od/operation/compendium/expert_challenge.py:42
+msgid "专业挑战室"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/full_in_bag.py:23
+#. src/zzz_od/hollow_zero/event/full_in_bag.py:35
+msgid "丢弃"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/drop_resonium.py:21
+msgid "丢弃鸣徽"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "临界推演"
+msgstr ""
+
+#. game_data/agent/rina.yml: agent_name
+msgid "丽娜"
+msgstr ""
+
+#. screen_info/ridu_weekly: 丽都周纪
+msgid "丽都周纪"
+msgstr ""
+
+#. src/zzz_od/application/city_fund/city_fund_app.py:36
+msgid "丽都城募"
+msgstr ""
+
+#. screen_info/suibian_temple_pawnshop: 按钮-云纹徽-周期
+msgid "云纹徽-周期"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/switch_resonium.py:44
+msgid "交换"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/switch_resonium.py:21
+msgid "交换鸣徽"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:38
+msgid "交易"
+msgstr ""
+
+#. screen_info/compendium: 今日最大活跃度
+msgid "今日最大活跃度"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "仓储区"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "仓储枢纽"
+msgstr ""
+
+#. screen_info/menu: 底部-仓库
+msgid "仓库"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_type_name
+#. game_data/compendium_data.yml: mission_type_name
+msgid "代理人技能"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_type_name
+msgid "代理人方案培养"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_type_name
+#. game_data/compendium_data.yml: mission_type_name
+msgid "代理人晋升"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "代理人经验"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "以太"
+msgstr ""
+
+#. src/zzz_od/operation/exchange_ether_battery.py:69
+msgid "以太电池"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "伏龙与战车"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "伐木机"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "休闲区域"
+msgstr ""
+
+#. game_data/compendium_data.yml: tab_name
+#. screen_info/compendium_combat: TAB-作战
+#. screen_info/compendium_errands: TAB-作战
+#. screen_info/compendium_primer: TAB-作战
+#. screen_info/compendium_tactics: TAB-作战
+#. ... +1
+msgid "作战"
+msgstr ""
+
+#. screen_info/lost_void_entry_standard: 作战潜能
+msgid "作战潜能"
+msgstr ""
+
+#. screen_info/coupon: 使用
+#. screen_info/hollow_zero_event: 邦布插件-使用
+msgid "使用"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/bangboo_plugin.py:52
+msgid "使用邦布插件"
+msgstr ""
+
+#. src/zzz_od/application/hollow_zero/lost_void/context/lost_void_context.py:224
+msgid "侦测到最后的敌人"
+msgstr ""
+
+#. screen_info/combat_simulation: 保存方案
+msgid "保存方案"
+msgstr ""
+
+#. screen_info/battle: 战斗结果-倒带
+msgid "倒带"
+msgstr ""
+
+#. screen_info/inter_knot: 按钮-停止追踪
+msgid "停止追踪"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:46
+#. src/zzz_od/hollow_zero/event/upgrade_resonium.py:44
+msgid "催化"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "光映广场"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "光映站"
+msgstr ""
+
+#. screen_info/menu: 兑换码兑换
+msgid "兑换"
+msgstr ""
+
+#. screen_info/menu_more: 按钮-兑换码
+#. src/zzz_od/application/redemption_code/redemption_code_app.py:72
+msgid "兑换码"
+msgstr ""
+
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:86
+msgid "兑换确认"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "入口通道"
+msgstr ""
+
+#. screen_info/drive_disc_dismantle: 按钮-全选已弃置
+msgid "全选已弃置"
+msgstr ""
+
+#. screen_info/city_fund: 任务-全部领取
+#. screen_info/city_fund: 等级-全部领取
+#. screen_info/email: 全部领取
+#. screen_info/hollow_zero_entry: 全部领取
+#. screen_info/lost_void_entry: 按钮-悬赏委托-全部领取
+#. ... +2
+msgid "全部领取"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "六分街"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "六分街站"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "共鸣测试"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/critical_stage.py:25
+msgid "关键进展"
+msgstr ""
+
+#. screen_info/battle: 战斗结果-再来一次
+msgid "再来一次"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "冥宁芙·双子"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "冰属性"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "冰结测试"
+msgstr ""
+
+#. screen_info/combat_simulation: 出战
+#. screen_info/common_deploy: 按钮-出战
+#. screen_info/hdd: 出战
+#. screen_info/hollow_zero_entry: 出战
+#. src/zzz_od/application/intel_board/intel_board_app.py:242
+#. ... +1
+msgid "出战"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "击破"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "击破振膜试验"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "击破演练"
+msgstr ""
+
+#. screen_info/lost_void_battle_fail: 按钮-分析
+msgid "分析"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "刚性测试"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "初生死路屠夫"
+msgstr ""
+
+#. screen_info/news_stand: 刮刮卡
+msgid "刮刮卡"
+msgstr ""
+
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_craft.py:31
+msgid "制造"
+msgstr ""
+
+#. screen_info/suibian_temple_craft: 标题-制造坊
+#. screen_info/suibian_temple_entry: 标题-制造坊
+msgid "制造坊"
+msgstr ""
+
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_craft_dispatch.py:38
+msgid "制造派驻"
+msgstr ""
+
+#. screen_info/lost_void_bangboo_store: 按钮-刷新
+#. screen_info/lost_void_bangboo_store: 按钮-刷新-可用
+#. screen_info/lost_void_choose_common: 按钮-刷新
+#. screen_info/suibian_temple_boobox: 按钮-刷新
+msgid "刷新"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "前哨区域"
+msgstr ""
+
+#. screen_info/3d_map: 按钮-前往
+#. screen_info/coffee_shop: 对话框前往
+#. screen_info/combat_simulation: 战斗结果-获得-前往
+#. src/zzz_od/operation/compendium/compendium_choose_mission_type.py:145
+msgid "前往"
+msgstr ""
+
+#. src/zzz_od/application/hollow_zero/lost_void/operation/lost_void_run_level.py:1153
+msgid "前往下一个区域"
+msgstr ""
+
+#. screen_info/lost_void_entry_periodic: 按钮-前往挑战
+msgid "前往挑战"
+msgstr ""
+
+#. screen_info/shiyu_defense: 前次行动最佳记录
+msgid "前次行动最佳记录"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "剧变节点"
+msgstr ""
+
+#. screen_info/shiyu_defense: 领取奖励-界面
+msgid "剧变节点奖励领取"
+msgstr ""
+
+#. screen_info/notorious_hunt: 剩余奖励次数
+msgid "剩余奖励次数"
+msgstr ""
+
+#. screen_info/common_screen: 左上角-区域
+msgid "区域"
+msgstr ""
+
+#. game_data/coffee_data.yml: category_name
+#. game_data/compendium_data.yml: category_name
+#. src/zzz_od/operation/compendium/area_patrol.py:43
+msgid "区域巡防"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "升温测试"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "危局强袭战"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "厄匹斯港"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "参汤黑咖"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/swift_supply.py:17
+msgid "及时补给"
+msgstr ""
+
+#. screen_info/enter_game: 按钮-退出登录-取消
+#. screen_info/item_processing_confirm: 按钮-取消
+#. screen_info/normal_world: 对话框取消
+#. screen_info/restore_charge: 取消
+#. screen_info/suibian_temple_boobox: 取消
+msgid "取消"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "口舌与刀兵"
+msgstr ""
+
+#. src/zzz_od/application/scratch_card/scratch_card_app.py:86
+msgid "只是来看刮刮卡和报纸"
+msgstr ""
+
+#. screen_info/news_stand: 叫醒他
+#. src/zzz_od/application/scratch_card/scratch_card_app.py:78
+msgid "叫醒他"
+msgstr ""
+
+#. screen_info/news_stand: 叫醒嗷呜
+#. src/zzz_od/application/scratch_card/scratch_card_app.py:82
+msgid "叫醒嗷呜"
+msgstr ""
+
+#. screen_info/hollow_zero_event: 交互可再次触发事件
+msgid "可再次触发事件"
+msgstr ""
+
+#. game_data/agent/corin.yml: agent_name
+msgid "可琳"
+msgstr ""
+
+#. screen_info/item_processing: 按钮-合成
+msgid "合成"
+msgstr ""
+
+#. game_data/compendium_data.yml: category_name
+msgid "合成电池"
+msgstr ""
+
+#. screen_info/item_processing: 合成素材不足
+msgid "合成素材不足"
+msgstr ""
+
+#. screen_info/enter_game: B服新-同意隐私政策
+msgid "同意"
+msgstr ""
+
+#. src/zzz_od/application/hou_hou_bakery/hou_hou_bakery_app.py:73
+msgid "同类型奖励"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "后勤商店"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "吼吼饼铺"
+msgstr ""
+
+#. screen_info/lost_void_entry: 按钮-周期
+#. screen_info/lost_void_entry_periodic: 按钮-周期
+#. screen_info/lost_void_entry_standard: 按钮-周期
+msgid "周期"
+msgstr ""
+
+#. src/zzz_od/application/intel_board/intel_board_app.py:331
+msgid "周期内可获取"
+msgstr ""
+
+#. game_data/compendium_data.yml: category_name
+msgid "周期征讨"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "命破"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "命破共鸣试验"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "命破演练"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "咖啡店"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "哨站区域"
+msgstr ""
+
+#. screen_info/suibian_temple_sales_stall: 标题-售卖铺
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_sales_stall.py:31
+msgid "售卖铺"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "商业街"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "喵吉长官"
+msgstr ""
+
+#. screen_info/news_stand: 嗷呜标题
+msgid "嗷呜"
+msgstr ""
+
+#. screen_info/news_stand: 嗷呜对话
+msgid "嗷呜睡得很香甜要不要惊动它呢"
+msgstr ""
+
+#. screen_info/news_stand: 嗷呜被你叫醒了
+msgid "嗷呜被你叫醒了"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "噪点水吧"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "回声室"
+msgstr ""
+
+#. screen_info/storage_wengine: 按钮-回收
+msgid "回收"
+msgstr ""
+
+#. screen_info/lost_void_route_change: 按钮-图例详情
+msgid "图例详情"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "基塔布鲁"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_type_name
+#. game_data/compendium_data.yml: mission_type_name
+msgid "基础材料"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "多佩冈亚·简"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "大富豪商店"
+msgstr ""
+
+#. screen_info/compendium: 活跃度奖励-奖励预览
+#. screen_info/lost_void_lottery: 按钮-奖励预览
+msgid "奖励预览"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "奥蒙德研究站"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "奥蕾莉亚学院"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:34
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:47
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:65
+msgid "好物铺"
+msgstr ""
+
+#. game_data/agent/nicole.yml: agent_name
+msgid "妮可"
+msgstr ""
+
+#. src/zzz_od/application/intel_board/intel_board_app.py:255
+msgid "委托代行中"
+msgstr ""
+
+#. game_data/agent/anton.yml: agent_name
+msgid "安东"
+msgstr ""
+
+#. game_data/agent/anby.yml: agent_name
+msgid "安比"
+msgstr ""
+
+#. screen_info/battle: 战斗结果-完成
+#. screen_info/common_screen: 完成
+#. screen_info/hollow_zero_event: 通关-完成
+#. screen_info/lost_void_battle_result: 按钮-完成
+msgid "完成"
+msgstr ""
+
+#. screen_info/suibian_temple_yumchaxian: 按钮-定期采办
+msgid "定期采办"
+msgstr ""
+
+#. game_data/coffee_data.yml: category_name
+#. game_data/compendium_data.yml: category_name
+#. src/zzz_od/operation/compendium/combat_simulation.py:49
+msgid "实战模拟室"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "对空六课办公室"
+msgstr ""
+
+#. screen_info/shiyu_defense_select_3: 前往第一间
+#. screen_info/shiyu_defense_select_3: 前往第三间
+#. screen_info/shiyu_defense_select_3: 前往第二间
+msgid "属性"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "巨厦遗骸"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "巨厦遗骸-内部"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "巨厦遗骸-核心"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "巨厦遗骸-腹地"
+msgstr ""
+
+#. screen_info/battle: 战斗结果-已达成
+msgid "已达成"
+msgstr ""
+
+#. src/zzz_od/application/hollow_zero/lost_void/context/lost_void_context.py:360
+msgid "已选择"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "布亚斯特城区"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "布联邦雕像"
+msgstr ""
+
+#. screen_info/lost_void_entry: 按钮-常规
+#. screen_info/lost_void_entry_periodic: 按钮-常规
+#. screen_info/lost_void_entry_standard: 按钮-常规
+msgid "常规"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "广场步道"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "库萨里库"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "度假村接待处"
+msgstr ""
+
+#. screen_info/city_fund: 开启丽都城募
+msgid "开启丽都城募"
+msgstr ""
+
+#. screen_info/lost_void_lottery: 按钮-开始
+msgid "开始"
+msgstr ""
+
+#. src/zzz_od/application/suibian_temple/suibian_temple_app.py:88
+msgid "开始托管"
+msgstr ""
+
+#. screen_info/matrix_action_team_select: 按钮-开始挑战
+msgid "开始挑战"
+msgstr ""
+
+#. screen_info/arcade: 开始游戏
+msgid "开始游戏"
+msgstr ""
+
+#. screen_info/random_play: 开始营业
+msgid "开始营业"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "异常"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "异常演练"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "异常磁体试验"
+msgstr ""
+
+#. game_data/compendium_data.yml: category_name
+#. src/zzz_od/application/shiyu_defense/shiyu_defense_battle.py:37
+msgid "式舆防卫战"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "强攻"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "强攻极片试验"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "强攻演练"
+msgstr ""
+
+#. screen_info/notorious_hunt: 当期剩余奖励次数
+msgid "当期剩余奖励次数"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "录像店"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "录像店营业点"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "影像档案架"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "彷徨猎手"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_pawnshop.py:54
+msgid "德丰大押"
+msgstr ""
+
+#. screen_info/restore_charge: 标题-快捷使用
+msgid "快捷使用"
+msgstr ""
+
+#. screen_info/3d_map: 按钮-快捷导航
+msgid "快捷导航"
+msgstr ""
+
+#. src/zzz_od/operation/compendium/compendium_choose_category.py:23
+#. src/zzz_od/operation/compendium/compendium_choose_mission_type.py:32
+#. src/zzz_od/operation/compendium/compendium_choose_tab.py:22
+#. src/zzz_od/operation/compendium/open_compendium.py:33
+#. src/zzz_od/operation/compendium/tp_by_compendium.py:27
+msgid "快捷手册"
+msgstr ""
+
+#. screen_info/drive_disc_dismantle: 按钮-快速选择
+msgid "快速选择"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "怪兽与怪客"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "怪兽二重奏"
+msgstr ""
+
+#. screen_info/shiyu_defense_select_3: 本期最佳总分
+msgid "总分"
+msgstr ""
+
+#. screen_info/restore_charge: 标题-恢复电量
+msgid "恢复电量"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "恶名·杜拉罕"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "恶名·装甲哈提"
+msgstr ""
+
+#. game_data/compendium_data.yml: category_name
+#. src/zzz_od/application/intel_board/intel_board_app.py:122
+#. src/zzz_od/operation/compendium/notorious_hunt.py:57
+msgid "恶名狩猎"
+msgstr ""
+
+#. src/zzz_od/operation/compendium/notorious_hunt_move.py:36
+msgid "恶名狩猎战斗"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "恶拳与凶枪"
+msgstr ""
+
+#. screen_info/hollow_zero_entry: 悬赏委托
+#. screen_info/lost_void_entry: 按钮-悬赏委托
+msgid "悬赏委托"
+msgstr ""
+
+#. src/zzz_od/application/intel_board/intel_board_app.py:85
+msgid "情报板"
+msgstr ""
+
+#. screen_info/city_fund: 成长任务
+msgid "成长任务"
+msgstr ""
+
+#. screen_info/battle_menu: 按钮-战况
+msgid "战况"
+msgstr ""
+
+#. screen_info/shiyu_defense: 战报
+msgid "战报"
+msgstr ""
+
+#. src/zzz_od/application/hollow_zero/lost_void/context/lost_void_context.py:222
+msgid "战斗开始"
+msgstr ""
+
+#. screen_info/compendium_combat: TAB-战术
+#. screen_info/compendium_errands: TAB-战术
+#. screen_info/compendium_primer: TAB-战术
+#. screen_info/compendium_tactics: TAB-战术
+#. screen_info/compendium_training: TAB-战术
+msgid "战术"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+#. screen_info/lost_void_entry_purge: 标题-战线肃清
+#. screen_info/lost_void_entry_standard: 按钮-战线肃清
+msgid "战线肃清"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "房间"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "报刊亭"
+msgstr ""
+
+#. screen_info/drive_disc_dismantle: 按钮-拆解
+#. screen_info/storage_drive_disc: 按钮-拆解
+msgid "拆解"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "拉面店"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "拟境湮灭战"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "拟真鏖战试炼"
+msgstr ""
+
+#. screen_info/normal_world: 任务追踪
+msgid "按自己的步调度过这一天"
+msgstr ""
+
+#. screen_info/combat_simulation: 挑战奖励
+msgid "挑战奖励"
+msgstr ""
+
+#. screen_info/combat_simulation: 挑战等级
+msgid "挑战等级"
+msgstr ""
+
+#. screen_info/battle_result_fail: 标题-挑战结果
+#. screen_info/fishing: 标题-挑战结果
+#. screen_info/hollow_zero_battle: 挑战结果
+#. screen_info/lost_void_battle_result: 标题-挑战结果
+msgid "挑战结果"
+msgstr ""
+
+#. screen_info/random_play: 换下
+msgid "换下"
+msgstr ""
+
+#. screen_info/lost_void_entry_periodic: 探索收集
+#. screen_info/lost_void_entry_standard: 探索收集
+msgid "探索收集"
+msgstr ""
+
+#. src/zzz_od/application/intel_board/intel_board_app.py:210
+msgid "接取失败"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/call_for_support.py:183
+msgid "接替小队成员"
+msgstr ""
+
+#. screen_info/random_play: 推荐上架
+msgid "推荐上架"
+msgstr ""
+
+#. screen_info/lost_void_gear: 按钮-携带
+msgid "携带"
+msgstr ""
+
+#. screen_info/battle: 战斗结果-撤退
+#. screen_info/lost_void_battle_fail: 按钮-撤退
+#. screen_info/shiyu_defense: 战斗结束-撤退
+msgid "撤退"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "支援"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "支援分频试验"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "支援演练"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "改装店"
+msgstr ""
+
+#. screen_info/hollow_zero_event: 放弃
+msgid "放弃"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "断层之谜"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "斯科特哨站"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "新艾利都特调"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "施工废墟"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "施工废墟-内部"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "施工废墟-前线"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "施工废墟-核心"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "施工废墟-腹地"
+msgstr ""
+
+#. screen_info/notorious_hunt: 按钮-无报酬模式
+msgid "无报酬模式"
+msgstr ""
+
+#. screen_info/suibian_temple_boobox: 标题-无法聘用
+msgid "无法聘用"
+msgstr ""
+
+#. game_data/compendium_data.yml: tab_name
+#. screen_info/compendium_combat: TAB-日常
+#. screen_info/compendium_errands: TAB-日常
+#. screen_info/compendium_primer: TAB-日常
+#. screen_info/compendium_tactics: TAB-日常
+#. ... +1
+msgid "日常"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "旧都列车"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "旧都列车-内部"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "旧都列车-前线"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "旧都列车-外围"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "旧都列车-核心"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "旧都列车-腹地"
+msgstr ""
+
+#. screen_info/normal_world: 星期
+#. screen_info/normal_world_basic: 星期
+msgid "星期"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "星环"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "星环VIP包厢"
+msgstr ""
+
+#. screen_info/random_play: 昨日账本
+msgid "昨日账本"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "智造工坊"
+msgstr ""
+
+#. screen_info/menu: 底部-更多
+#. src/zzz_od/application/redemption_code/redemption_code_app.py:64
+#. src/zzz_od/operation/enter_game/switch_account.py:34
+msgid "更多"
+msgstr ""
+
+#. screen_info/menu_more: 标题-更多功能
+msgid "更多功能"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "月壤摩咔"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "月壤摩咔（浓）"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "月壤摩咔（淡）"
+msgstr ""
+
+#. src/zzz_od/application/hollow_zero/lost_void/context/lost_void_context.py:359
+msgid "有同流派武备"
+msgstr ""
+
+#. screen_info/ridu_weekly: 未完成
+msgid "未完成"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "未来邦布研究室"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "未知复合侵蚀体"
+msgstr ""
+
+#. game_data/agent/ben.yml: agent_name
+msgid "本"
+msgstr ""
+
+#. game_data/agent/zhu_yuan.yml: agent_name
+msgid "朱鸢"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "机师与叛甲"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "机械维修区"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "杂货店"
+msgstr ""
+
+#. screen_info/storage_material: 标题-材料道具
+msgid "材料道具"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "果泡拿提"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "果泡拿提（淡）"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+#. src/zzz_od/application/hollow_zero/withered_domain/withered_domain_app.py:135
+msgid "枯萎之都"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "柜台"
+msgstr ""
+
+#. src/zzz_od/application/hou_hou_bakery/hou_hou_bakery_app.py:86
+msgid "查看今天"
+msgstr ""
+
+#. src/zzz_od/application/random_play/random_play_app.py:112
+msgid "查看经营状况"
+msgstr ""
+
+#. screen_info/3d_map: 标题-标识点筛选
+msgid "标识点筛选"
+msgstr ""
+
+#. game_data/agent/grace.yml: agent_name
+msgid "格莉丝"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "桶之贤者"
+msgstr ""
+
+#. screen_info/suibian_temple_boobox: 次数用尽
+msgid "次数用尽"
+msgstr ""
+
+#. screen_info/random_play: 正在营业
+msgid "正在营业"
+msgstr ""
+
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:527
+msgid "正确时机点击按键上鱼"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "步行区域"
+msgstr ""
+
+#. screen_info/news_stand: 每日可刮取一次
+msgid "每日可刮取一次"
+msgstr ""
+
+#. src/zzz_od/application/hou_hou_bakery/hou_hou_bakery_app.py:94
+msgid "每日可领取一次"
+msgstr ""
+
+#. screen_info/compendium: 每日怪物卡双倍掉落次数
+msgid "每日怪物卡双倍掉落次数"
+msgstr ""
+
+#. game_data/agent/billy.yml: agent_name
+msgid "比利"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "水色幻影水族馆"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "汀曼咖啡"
+msgstr ""
+
+#. screen_info/coffee_shop: 对话框标题-汀曼大师
+msgid "汀曼大师"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "汀曼特调"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "汉斯·蓄能型"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "沙罗特调"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "沙罗特调（浓）"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "沙罗特调（淡）"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "治安局办事处"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "泅珑围"
+msgstr ""
+
+#. game_data/agent/piper.yml: agent_name
+msgid "派派"
+msgstr ""
+
+#. screen_info/suibian_temple_entry: 按钮-派驻邦布
+msgid "派驻邦布"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "流光大厅"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "流明"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "浓缩咖啡"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/remove_corruption.py:23
+msgid "清除"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/remove_corruption.py:17
+msgid "清除侵蚀症状"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "渡口哨站"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "港口步道"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "游侠与守卫"
+msgstr ""
+
+#. screen_info/suibian_temple_entry: 按钮-游历
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_adventure_squad.py:50
+msgid "游历"
+msgstr ""
+
+#. screen_info/suibian_temple_adventure: 按钮-游历小队
+msgid "游历小队"
+msgstr ""
+
+#. screen_info/enter_game: 游戏数据更新提示
+msgid "游戏数据已更新"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "澄辉坪"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "火属性"
+msgstr ""
+
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:386
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:525
+msgid "点击按键抛竿"
+msgstr ""
+
+#. screen_info/enter_game: 国际服-点击登录
+msgid "点击登录"
+msgstr ""
+
+#. screen_info/fishing: 按钮-点击空白处关闭
+msgid "点击空白处关闭"
+msgstr ""
+
+#. screen_info/arcade: 蛇对蛇-点击空白处继续
+msgid "点击空白处继续"
+msgstr ""
+
+#. screen_info/enter_game: 点击进入游戏
+msgid "点击进入游戏"
+msgstr ""
+
+#. screen_info/coffee_shop: 点单
+#. screen_info/noodle_shop: 点单
+msgid "点单"
+msgstr ""
+
+#. screen_info/intel_board: 点数兑换
+msgid "点数兑换"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "热望角"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "热焰冲浪"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "煮釜火锅店"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "片刻闲"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "物理"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "牲鬼·凶魁愚者"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "牲鬼·卫律使者"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "牲鬼·布林格"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:42
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:72
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:87
+msgid "特价折扣"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "特训目标"
+msgstr ""
+
+#. screen_info/lost_void_entry_task_force: 按钮-特遣任务
+msgid "特遣任务"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+#. screen_info/lost_void_entry_standard: 按钮-特遣调查
+msgid "特遣调查"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "猎人与忠犬"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "猎手与凶兽"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "猎血清道夫"
+msgstr ""
+
+#. game_data/agent/nekomata.yml: agent_name
+msgid "猫又"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "玩具店"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "环岛射击"
+msgstr ""
+
+#. game_data/agent/koleda.yml: agent_name
+msgid "珂蕾妲"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "琢光测试"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "电属性"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "电影院"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "电流测试"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "电玩店"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "疯子与追随者"
+msgstr ""
+
+#. src/zzz_od/operation/enter_game/switch_account.py:41
+msgid "登出"
+msgstr ""
+
+#. screen_info/enter_game: B服-登录
+msgid "登录"
+msgstr ""
+
+#. screen_info/enter_game: B服新-手机号登录
+msgid "登录/注册"
+msgstr ""
+
+#. screen_info/enter_game: B服新-登录记录
+msgid "登录记录"
+msgstr ""
+
+#. screen_info/enter_game: 按钮-登陆其他账号
+msgid "登陆其他账号"
+msgstr ""
+
+#. screen_info/suibian_temple_pawnshop: 按钮-百通宝-周期
+msgid "百通宝-周期"
+msgstr ""
+
+#. game_data/compendium_data.yml: tab_name
+#. screen_info/compendium_combat: TAB-目标
+#. screen_info/compendium_errands: TAB-目标
+#. screen_info/compendium_primer: TAB-目标
+#. screen_info/compendium_tactics: TAB-目标
+#. ... +1
+msgid "目标"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+#. screen_info/lost_void_entry_matrix_action: 标题-矩阵行动
+#. screen_info/lost_void_entry_periodic: 区域-矩阵行动
+msgid "矩阵行动"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "研发中心"
+msgstr ""
+
+#. screen_info/enter_game: 切换账号确定
+#. screen_info/enter_game: 按钮-退出登录-确定
+#. screen_info/enter_game: 游戏数据更新-确定
+#. screen_info/fishing: 按钮-确定
+#. screen_info/hollow_zero_battle: 鸣徽-确定
+#. ... +8
+msgid "确定"
+msgstr ""
+
+#. screen_info/combat_simulation: 确定并出战
+#. screen_info/common_deploy: 按钮-等级低-确定并出战
+#. screen_info/hdd: 确定并出战
+#. screen_info/life_on_line: 确定并出战
+msgid "确定并出战"
+msgstr ""
+
+#. screen_info/battle_menu: 按钮-脱离卡死-确认
+#. screen_info/battle_menu: 按钮-退出战斗-确认
+#. screen_info/city_fund: 按钮-确认
+#. screen_info/coffee_shop: 不可贪杯确认
+#. screen_info/coffee_shop: 对话框确认
+#. ... +50
+msgid "确认"
+msgstr ""
+
+#. screen_info/item_processing_confirm: 标题-合成确认
+msgid "确认使用"
+msgstr ""
+
+#. screen_info/suibian_temple_sales_stall: 按钮-确认派驻
+msgid "确认派驻"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/confirm_resonium.py:17
+#. src/zzz_od/hollow_zero/event/upgrade_resonium.py:21
+msgid "确认鸣徽"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "祸首·通缉打手"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/hollow_exit_by_menu.py:19
+msgid "离开空洞"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "秽息司祭"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "秽息蚀者·阿瓦鲁斯"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "秽息行者·蝎骸"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "秽蚀·狛野真斗"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "空域戒戍者"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "空泡摩咔"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "空泡摩咔（淡）"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "空洞墨利诺厄入口"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/hollow_runner.py:57
+msgid "空洞操作器"
+msgstr ""
+
+#. screen_info/life_on_line: 第二章间章
+msgid "第二章间章"
+msgstr ""
+
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:526
+msgid "等待上鱼"
+msgstr ""
+
+#. screen_info/city_fund: 等级回馈
+msgid "等级回馈"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "算枢广场"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "红茶拿提"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "红茶拿提（浓）"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "红茶拿提（淡）"
+msgstr ""
+
+#. screen_info/suibian_temple_entry: 按钮-经营
+msgid "经营"
+msgstr ""
+
+#. screen_info/random_play: 经营状况
+msgid "经营状况"
+msgstr ""
+
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:111
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:62
+msgid "经营购置"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "绮梦度假村"
+msgstr ""
+
+#. screen_info/menu: 底部-绳网
+msgid "绳网"
+msgstr ""
+
+#. screen_info/coupon: 绳网信用
+msgid "绳网信用"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "缆车-澄辉坪站"
+msgstr ""
+
+#. screen_info/suibian_temple_boobox: 按钮-聘用
+msgid "聘用"
+msgstr ""
+
+#. screen_info/hollow_zero_event: 背包
+msgid "背包"
+msgstr ""
+
+#. screen_info/hollow_zero_event: 背包已满
+msgid "背包已满"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "胡椒拿提"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "胡椒拿提（淡）"
+msgstr ""
+
+#. screen_info/battle_menu: 按钮-脱离卡死
+msgid "脱离卡死"
+msgstr ""
+
+#. screen_info/commission_assistant: 按钮-自动
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:433
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:457
+msgid "自动"
+msgstr ""
+
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_auto_manage.py:21
+msgid "自动托管"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "自定义卡组1"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "自定义卡组2"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "自定义卡组3"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "自定义卡组4"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "自定义卡组5"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "自定义模板"
+msgstr ""
+
+#. src/zzz_od/application/intel_board/intel_board_app.py:248
+msgid "至少选择1位代理人出战"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "色雷斯人"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "艾玫尔中央公园"
+msgstr ""
+
+#. game_data/agent/ellen.yml: agent_name
+msgid "艾莲"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "芝托邦餐厅"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "芭莱大厦前"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "花店"
+msgstr ""
+
+#. game_data/agent/soukaku.yml: agent_name
+msgid "苍角"
+msgstr ""
+
+#. game_data/agent/lycaon.yml: agent_name
+msgid "莱卡恩"
+msgstr ""
+
+#. screen_info/combat_simulation: 战斗结果-获得
+#. screen_info/item_processing_obtained: 标题-获得
+#. screen_info/restore_charge: 标题-获得
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:77
+msgid "获得"
+msgstr ""
+
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:438
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:457
+msgid "菜单"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "薄荷黑咖"
+msgstr ""
+
+#. screen_info/lostvoid_indexpanel: 藏品
+msgid "藏品"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "蛮横力士"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:50
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:64
+msgid "血汗交易"
+msgstr ""
+
+#. screen_info/commission_assistant: 左上角街区
+#. screen_info/hdd: 街区
+#. screen_info/hollow_zero_entry: 街区
+#. screen_info/lost_void_entry_matrix_action: 按钮-街区
+#. screen_info/lost_void_entry_purge: 按钮-街区
+#. ... +6
+msgid "街区"
+msgstr ""
+
+#. src/zzz_od/operation/arcade/arcade_start_game.py:61
+msgid "街机模式"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "览海道"
+msgstr ""
+
+#. game_data/coffee_data.yml: tab_name
+#. game_data/compendium_data.yml: tab_name
+#. screen_info/compendium_combat: TAB-训练
+#. screen_info/compendium_errands: TAB-训练
+#. screen_info/compendium_primer: TAB-训练
+#. ... +2
+msgid "训练"
+msgstr ""
+
+#. screen_info/battle_menu: 按钮-设置
+msgid "设置"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "诡步与重壁"
+msgstr ""
+
+#. screen_info/lost_void_bangboo_store: 文本-详情
+#. screen_info/lost_void_choose_common: 文本-详情
+#. screen_info/lost_void_gear: 文本-详情
+msgid "详情"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "调查专项"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "调查员培训课"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "贝克福德街"
+msgstr ""
+
+#. screen_info/enter_game: 国服-账号密码
+#. screen_info/enter_game: 国服-账号密码-新
+msgid "账号密码"
+msgstr ""
+
+#. src/zzz_od/application/hollow_zero/lost_void/operation/interact/lost_void_bangboo_store.py:195
+msgid "购买"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "赏金专项"
+msgstr ""
+
+#. screen_info/coffee_shop: 点单后跳过
+#. screen_info/suibian_temple_boobox: 按钮-跳过
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:451
+msgid "跳过"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "车库"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "辉金中枢"
+msgstr ""
+
+#. screen_info/enter_game: 国际服-密码输入区域
+msgid "输入密码"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "迅脊与裂爪"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "近海石礁"
+msgstr ""
+
+#. screen_info/arcade: 蛇对蛇-加载完成
+msgid "返回"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:60
+msgid "进入商店"
+msgstr ""
+
+#. screen_info/enter_game: 国服-账号密码进入游戏
+#. screen_info/enter_game: 国服-账号密码进入游戏-新
+#. screen_info/enter_game: 账号确认-进入游戏
+msgid "进入游戏"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "远海极钓"
+msgstr ""
+
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:528
+msgid "连点"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+#. src/zzz_od/application/hollow_zero/lost_void/lost_void_app.py:128
+msgid "迷失之地"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "迷宫诡域"
+msgstr ""
+
+#. screen_info/inter_knot: 按钮-追踪
+msgid "追踪"
+msgstr ""
+
+#. screen_info/battle: 战斗结果-退出
+#. screen_info/battle_result_fail: 按钮-退出
+#. screen_info/notorious_hunt: 挑战结果-退出
+#. screen_info/shiyu_defense: 战斗结束-退出
+msgid "退出"
+msgstr ""
+
+#. screen_info/enter_game: 退出登录-保留登录记录
+msgid "退出并保留登录记录"
+msgstr ""
+
+#. screen_info/enter_game: 退出登录-清除登录记录
+msgid "退出并清除登录记录"
+msgstr ""
+
+#. screen_info/battle_menu: 按钮-退出战斗
+#. screen_info/hollow_zero_battle: 退出战斗
+#. screen_info/notorious_hunt: 退出战斗
+#. screen_info/shiyu_defense: 退出战斗
+msgid "退出战斗"
+msgstr ""
+
+#. screen_info/enter_game: 标题-退出登录
+msgid "退出登录"
+msgstr ""
+
+#. screen_info/arcade: 选择
+#. screen_info/notorious_hunt: 选择
+#. src/zzz_od/hollow_zero/event/choose_resonium.py:47
+#. src/zzz_od/operation/compendium/notorious_hunt_move.py:142
+msgid "选择"
+msgstr ""
+
+#. src/zzz_od/operation/compendium/compendium_choose_mission_type.py:33
+msgid "选择副本类型"
+msgstr ""
+
+#. screen_info/random_play: 选择宣传员
+msgid "选择宣传员"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/choose_resonium.py:21
+msgid "选择鸣徽"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/coffee_data.yml: mission_type_name
+msgid "通用"
+msgstr ""
+
+#. screen_info/item_processing: 标题-道具处理
+#. screen_info/storage_material: 按钮-道具处理
+msgid "道具处理"
+msgstr ""
+
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_boo_box.py:39
+msgid "邦巢"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "邦巢柜"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:31
+msgid "邦布商人"
+msgstr ""
+
+#. screen_info/hollow_zero_event: 邦布插件-标题
+msgid "邦布插件"
+msgstr ""
+
+#. screen_info/email: 标题-邮件
+#. screen_info/menu: 底部-邮件
+#. screen_info/menu: 邮件
+msgid "邮件"
+msgstr ""
+
+#. screen_info/suibian_temple_yumchaxian: 按钮-邻里心愿
+msgid "邻里心愿"
+msgstr ""
+
+#. screen_info/suibian_temple_entry: 按钮-邻里街坊
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:178
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:51
+msgid "邻里街坊"
+msgstr ""
+
+#. screen_info/lost_void_battle_fail: 按钮-重播
+msgid "重播"
+msgstr ""
+
+#. screen_info/battle_menu: 按钮-重新开始
+#. screen_info/notorious_hunt: 重新开始
+msgid "重新开始"
+msgstr ""
+
+#. screen_info/shiyu_defense_select_3: 重置全部
+#. src/zzz_od/application/intel_board/intel_board_app.py:116
+msgid "重置"
+msgstr ""
+
+#. screen_info/enter_game: 重试
+msgid "重试"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "野火镇"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "铁律与狂徒"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "锋御"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "锋御演练"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "锋御耦合试验"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "锐牙与钝斧"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "镀剂专项"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "镇风地"
+msgstr ""
+
+#. src/zzz_od/application/commission_assistant/commission_assistant_app.py:529
+msgid "长按"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "防护"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "防护演练"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_name
+#. game_data/compendium_data.yml: mission_name
+msgid "防护音圈试验"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "阿朔"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/swift_supply.py:23
+msgid "降低压力值"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_adventure_squad.py:50
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_auto_manage.py:21
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_boo_box.py:39
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_craft.py:31
+#. ... +5
+msgid "随便观"
+msgstr ""
+
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_adventure_dispatch.py:37
+msgid "随便观-游历派遣"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "随便观外庭"
+msgstr ""
+
+#. screen_info/lost_void_entry_purge: 按钮-难度
+msgid "难度"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/hollow_quick_runner.py:26
+msgid "零号业绩速刷"
+msgstr ""
+
+#. game_data/compendium_data.yml: category_name
+msgid "零号空洞"
+msgstr ""
+
+#. game_data/agent/lucy.yml: agent_name
+msgid "露西"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "音像店"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "音擎专项"
+msgstr ""
+
+#. screen_info/storage_wengine: 标题-音擎仓库
+msgid "音擎仓库"
+msgstr ""
+
+#. game_data/coffee_data.yml: mission_type_name
+#. game_data/compendium_data.yml: mission_type_name
+msgid "音擎改装"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "音擎经验"
+msgstr ""
+
+#. screen_info/combat_simulation: 预备出战
+msgid "预备出战"
+msgstr ""
+
+#. screen_info/combat_simulation: 预备编队
+#. screen_info/matrix_action_team_select: 预备编队
+#. screen_info/menu_more: 按钮-预备编队
+#. src/zzz_od/application/intel_board/intel_board_app.py:206
+msgid "预备编队"
+msgstr ""
+
+#. screen_info/ridu_weekly: 领取
+msgid "领取"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name
+msgid "风切测试"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "风属性"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+#. src/zzz_od/application/suibian_temple/operations/suibian_temple_yum_cha_sin.py:54
+msgid "饮茶仙"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "饮茶仙宴会厅"
+msgstr ""
+
+#. screen_info/drive_disc_dismantle: 标题-驱动盘拆解
+msgid "驱动"
+msgstr ""
+
+#. screen_info/storage_drive_disc: 标题-驱动仓库
+msgid "驱动仓库"
+msgstr ""
+
+#. screen_info/common_deploy: 标题-驱动盘数量已达到可拥有上限
+msgid "驱动盘数量已达到可拥有上限"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_name_display
+msgid "驱动盘经验"
+msgstr ""
+
+#. screen_info/life_on_line: 对话人
+msgid "高坂"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "高塔与巨炮"
+msgstr ""
+
+#. game_data/compendium_data.yml: mission_type_name
+msgid "魇缚者·叶释渊"
+msgstr ""
+
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:241
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:68
+#. src/zzz_od/hollow_zero/event/bamboo_merchant.py:83
+msgid "鸣徽交易"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "麦草拿提"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "麦草拿提（浓）"
+msgstr ""
+
+#. game_data/coffee_data.yml: coffee_name
+msgid "麦草拿提（淡）"
+msgstr ""
+
+#. game_data/map_area.yml: area_name
+msgid "黑雁工地旧址"
+msgstr ""
+
+#. src/zzz_od/application/hollow_zero/lost_void/context/lost_void_context.py:361
+msgid "齿轮硬币不足"
+msgstr ""
+
+#. game_data/map_area.yml: tp_list
+msgid "齿轮街"
+msgstr ""

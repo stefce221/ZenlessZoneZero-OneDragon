@@ -1,4 +1,3 @@
-import difflib
 import time
 from typing import List, Optional
 
@@ -168,14 +167,14 @@ def check_event_text_and_run(op: ZOperation, screen: MatLike, handlers: List[Eve
     # 由于选项和识别的文本都是多个，多对多的情况下需要双向匹配才算成功匹配
     for handler in handlers:
         handler_event_str = gt(handler.target_cn, 'game')
-        results = difflib.get_close_matches(handler_event_str, ocr_result_list, n=1)
+        results = str_utils.get_close_matches(handler_event_str, ocr_result_list, n=1)
 
         if results is None or len(results) == 0:
             continue
 
         ocr_result = results[0]
         # 同时需要反向匹配到一样的
-        results2 = difflib.get_close_matches(ocr_result, handler_str_list, n=1)
+        results2 = str_utils.get_close_matches(ocr_result, handler_str_list, n=1)
         if results2 is None or len(results2) == 0 or results2[0] != handler_event_str:
             continue
 

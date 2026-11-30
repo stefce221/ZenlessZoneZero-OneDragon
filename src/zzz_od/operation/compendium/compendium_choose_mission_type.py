@@ -1,4 +1,3 @@
-import difflib
 
 from one_dragon.base.geometry.point import Point
 from one_dragon.base.geometry.rectangle import Rect
@@ -74,7 +73,7 @@ class CompendiumChooseMissionType(ZOperation):
             if mrl.max is None:
                 continue
 
-            results = difflib.get_close_matches(ocr_result, target_list, n=1)
+            results = str_utils.get_close_matches(ocr_result, target_list, n=1)
 
             if results is None or len(results) == 0:
                 continue

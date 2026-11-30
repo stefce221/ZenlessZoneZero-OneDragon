@@ -1,8 +1,8 @@
-import difflib
 
 from cv2.typing import MatLike
 
 from one_dragon.base.screen.screen_area import ScreenArea
+from one_dragon.utils import str_utils
 from one_dragon.utils.i18_utils import gt
 from zzz_od.config.team_config import PredefinedTeamInfo
 from zzz_od.context.zzz_context import ZContext
@@ -353,7 +353,7 @@ def check_type_by_area(
     target_text_list = [gt(dmg_type.value, 'game') for dmg_type in dmg_type_list]
 
     for ocr_result in ocr_map:
-        match_result_list = difflib.get_close_matches(ocr_result, target_text_list, n=1)
+        match_result_list = str_utils.get_close_matches(ocr_result, target_text_list, n=1)
         if len(match_result_list) > 0:
             return dmg_type_list[target_text_list.index(match_result_list[0])]
 

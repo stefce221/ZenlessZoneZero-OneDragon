@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import difflib
 import inspect
 import time
 from collections.abc import Callable
@@ -1199,7 +1198,7 @@ class Operation(OperationBase):
             ocr_result_list.append(ocr_result)
             mrl_list.append(mrl)
 
-        results = difflib.get_close_matches(gt(target_cn, 'game'), ocr_result_list, n=1)
+        results = str_utils.get_close_matches(gt(target_cn, 'game'), ocr_result_list, n=1)
         if results is None or len(results) == 0:
             return self.round_retry(f'找不到 {target_cn}', wait=retry_wait, wait_round_time=retry_wait_round)
 
