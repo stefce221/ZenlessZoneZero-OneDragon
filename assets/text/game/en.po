@@ -320,7 +320,7 @@ msgstr ""
 
 #. screen_info/combat_simulation: 保存方案
 msgid "保存方案"
-msgstr ""
+msgstr "Save Plan"
 
 #. screen_info/battle: 战斗结果-倒带
 msgid "倒带"
@@ -2189,7 +2189,7 @@ msgstr "W-Engine EXP"
 
 #. screen_info/combat_simulation: 预备出战
 msgid "预备出战"
-msgstr ""
+msgstr "Deploy Preset|Preset"
 
 #. screen_info/combat_simulation: 预备编队
 #. screen_info/matrix_action_team_select: 预备编队
