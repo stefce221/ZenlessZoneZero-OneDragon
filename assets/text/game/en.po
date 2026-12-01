@@ -139,7 +139,7 @@ msgstr "Corrupted Overlord - Pompey"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "丁尼"
-msgstr ""
+msgstr "Dennies"
 
 #. game_data/map_area.yml: tp_list
 msgid "三Z设计工作室"
@@ -270,11 +270,11 @@ msgstr "Agent Promotion"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "代理人经验"
-msgstr ""
+msgstr "Agent EXP"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "以太"
-msgstr ""
+msgstr "Ether"
 
 #. src/zzz_od/operation/exchange_ether_battery.py:69
 msgid "以太电池"
@@ -400,7 +400,7 @@ msgstr "Twin Marionettes"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "冰属性"
-msgstr ""
+msgstr "Ice"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -418,7 +418,7 @@ msgstr "Deploy"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "击破"
-msgstr ""
+msgstr "Stun"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -611,7 +611,7 @@ msgstr "Periodic Conquest"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "命破"
-msgstr ""
+msgstr "Rupture"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "命破共鸣试验"
@@ -826,7 +826,7 @@ msgstr "Open"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "异常"
-msgstr ""
+msgstr "Anomaly"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -845,7 +845,7 @@ msgstr "Shiyu Defense"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "强攻"
-msgstr ""
+msgstr "Attack"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -1057,7 +1057,7 @@ msgstr "Retreat"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "支援"
-msgstr ""
+msgstr "Support"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -1357,7 +1357,7 @@ msgstr "Luminous Hall"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "流明"
-msgstr ""
+msgstr "Lumiflux"
 
 #. game_data/coffee_data.yml: coffee_name
 msgid "浓缩咖啡"
@@ -1402,7 +1402,7 @@ msgstr "Failume Heights"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "火属性"
-msgstr ""
+msgstr "Fire"
 
 #. src/zzz_od/application/commission_assistant/commission_assistant_app.py:386
 #. src/zzz_od/application/commission_assistant/commission_assistant_app.py:525
@@ -1452,7 +1452,7 @@ msgstr "Cuppa Moment"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "物理"
-msgstr ""
+msgstr "Physical"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "牲鬼·凶魁愚者"
@@ -1474,7 +1474,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "特训目标"
-msgstr ""
+msgstr "Training Target"
 
 #. screen_info/lost_void_entry_task_force: 按钮-特遣任务
 msgid "特遣任务"
@@ -1519,7 +1519,7 @@ msgstr "Light Tuning Test"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "电属性"
-msgstr ""
+msgstr "Electric"
 
 #. game_data/map_area.yml: tp_list
 msgid "电影院"
@@ -2084,7 +2084,7 @@ msgstr "Iron Law and Outlaws"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "锋御"
-msgstr ""
+msgstr "Armorer"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "锋御演练"
@@ -2113,7 +2113,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "防护"
-msgstr ""
+msgstr "Defense"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -2185,7 +2185,7 @@ msgstr "W-Engine Modification"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "音擎经验"
-msgstr ""
+msgstr "W-Engine EXP"
 
 #. screen_info/combat_simulation: 预备出战
 msgid "预备出战"
@@ -2208,7 +2208,7 @@ msgstr "Gale Test"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "风属性"
-msgstr ""
+msgstr "Wind"
 
 #. game_data/map_area.yml: tp_list
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_yum_cha_sin.py:54
@@ -2233,7 +2233,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "驱动盘经验"
-msgstr ""
+msgstr "Drive Disc EXP"
 
 #. screen_info/life_on_line: 对话人
 msgid "高坂"
@@ -2459,3 +2459,48 @@ msgstr "Phoenix"
 
 msgid "赛维里安"
 msgstr "Severian"
+
+msgid "摇摆爵士 混沌重金属"
+msgstr "Swing Jazz / Chaotic Metal"
+
+msgid "激素朋克 獠牙重金属"
+msgstr "Hormone Punk / Fanged Metal"
+
+msgid "震星迪斯科 雷暴重金属"
+msgstr "Shockstar Disco / Thunder Metal"
+
+msgid "啄木鸟电音 灵魂摇滚"
+msgstr "Woodpecker Electro / Soul Rock"
+
+msgid "河豚电音 炎狱重金属"
+msgstr "Puffer Electro / Inferno Metal"
+
+msgid "自由蓝调 极地重金属"
+msgstr "Freedom Blues / Polar Metal"
+
+msgid "混沌爵士 原始朋克"
+msgstr "Chaos Jazz / Proto Punk"
+
+msgid "折枝剑歌 静听嘉音"
+msgstr "Branch & Blade Song / Astral Voice"
+
+msgid "如影相随 法厄同之歌"
+msgstr "Shadow Harmony / Phaethon's Melody"
+
+msgid "云岿如我 山大王"
+msgstr "Yunkui Tales / King of the Summit"
+
+msgid "拂晓生花 月光骑士颂"
+msgstr "Dawn's Bloom / Moonlight Lullaby"
+
+msgid "沧浪行歌 流光咏叹"
+msgstr "White Water Ballad / Shining Aria"
+
+msgid "雪兔梦游仙境 囚徒手记"
+msgstr "Bunny in Wonderland / Notes from the Chained"
+
+msgid "呼啸沙龙 拂晓行纪"
+msgstr "Wuthering Salon / The Sky Ablaze"
+
+msgid "谶羽之誓 荆棘玫瑰"
+msgstr "Feathered Fate / Thorned Rose"

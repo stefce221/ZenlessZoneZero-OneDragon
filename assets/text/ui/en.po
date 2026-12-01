@@ -776,9 +776,6 @@ msgstr "Dedicated Team - Lycaon"
 msgid "专属配队-莱特"
 msgstr "Dedicated Team - Lighter"
 
-msgid "全配队通用"
-msgstr "Universal (All Teams)"
-
 msgid "击破站场-强攻速切"
 msgstr "Stun On-Field - Attack Quick Swap"
 
@@ -835,3 +832,60 @@ msgstr "Default - Achievement Mode"
 
 msgid "真拿命验收"
 msgstr "Life-or-Death Test"
+
+msgid "战线肃清"
+msgstr "Frontline Clearance"
+
+msgid "特遣调查"
+msgstr "Special Investigation"
+
+msgid "断层之谜"
+msgstr "Fault Mystery"
+
+msgid "旧都列车"
+msgstr "Old Capital Train"
+
+msgid "施工废墟"
+msgstr "Construction Ruins"
+
+msgid "巨厦遗骸"
+msgstr "Skyscraper Remains"
+
+msgid "旧都列车-外围"
+msgstr "Old Capital Train - Outer Ring"
+
+msgid "旧都列车-前线"
+msgstr "Old Capital Train - Frontline"
+
+msgid "旧都列车-内部"
+msgstr "Old Capital Train - Interior"
+
+msgid "旧都列车-腹地"
+msgstr "Old Capital Train - Hinterland"
+
+msgid "旧都列车-核心"
+msgstr "Old Capital Train - Core"
+
+msgid "施工废墟-前线"
+msgstr "Construction Ruins - Frontline"
+
+msgid "施工废墟-内部"
+msgstr "Construction Ruins - Interior"
+
+msgid "施工废墟-腹地"
+msgstr "Construction Ruins - Hinterland"
+
+msgid "施工废墟-核心"
+msgstr "Construction Ruins - Core"
+
+msgid "巨厦遗骸-内部"
+msgstr "Skyscraper Remains - Interior"
+
+msgid "巨厦遗骸-腹地"
+msgstr "Skyscraper Remains - Hinterland"
+
+msgid "巨厦遗骸-核心"
+msgstr "Skyscraper Remains - Core"
+
+msgid "恶名狩猎 深度追猎"
+msgstr "Notorious Hunt (Deep Hunt)"

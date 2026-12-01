@@ -1,8 +1,24 @@
 import os
 
 from one_dragon.base.config.config_item import ConfigItem
-from one_dragon.utils import os_utils, yaml_utils
+from one_dragon.utils import i18_utils, os_utils, yaml_utils
 from one_dragon.utils.log_utils import log
+
+
+def _plan_display_label(text: str) -> str:
+    """
+    体力计划下拉框显示的副本名称
+    这些名称属于游戏文本 优先使用界面语言对应的游戏文本翻译
+    界面翻译里同名的词可能是别的意思 例如界面里的 异常 指出错 这里指异常特性
+    没有翻译 或译文带 | (OCR 用的多个候选) 时 保留原文 交给界面翻译
+    """
+    lang = i18_utils.get_default_lang()
+    if lang == 'zh':
+        return text
+    translated = i18_utils.gt(text, 'game', lang=lang)
+    if translated == text or '|' in translated:
+        return text
+    return translated
 
 
 class CompendiumTab:
@@ -223,7 +239,7 @@ class CompendiumService:
         mission_type_list = self.get_mission_type_list_data('训练', category_name)
         for mission_type_item in mission_type_list:
             config_list.append(ConfigItem(
-                label=mission_type_item.mission_type_name_display,
+                label=_plan_display_label(mission_type_item.mission_type_name_display),
                 value=mission_type_item.mission_type_name
             ))
 
@@ -235,7 +251,7 @@ class CompendiumService:
         mission_list = self.get_mission_list_data('训练', category_name, mission_type)
         for mission_item in mission_list:
             config_list.append(ConfigItem(
-                label=mission_item.mission_name_display,
+                label=_plan_display_label(mission_item.mission_name_display),
                 value=mission_item.mission_name
             ))
 
@@ -259,7 +275,7 @@ class CompendiumService:
         mission_type_list = self.get_mission_type_list_data('训练', category_name)
         for mission_type_item in mission_type_list:
             config_list.append(ConfigItem(
-                label=mission_type_item.mission_type_name_display,
+                label=_plan_display_label(mission_type_item.mission_type_name_display),
                 value=mission_type_item.mission_type_name
             ))
 
