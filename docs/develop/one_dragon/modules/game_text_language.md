@@ -23,7 +23,14 @@
   - 更长的按 `1 - max(percent, 0.7)` 的比例允许错字。
   - 不会匹配到单词内部（避免 Start / Restart）。
 - 直接用 `difflib.get_close_matches` 的地方改用 `str_utils.get_close_matches`。
+- difflib 相似度阈值不低于 0.75（中文默认 0.6）：英文单词之间容易凑出相同字母，0.6 会把 Trial 认成 Thracian。
 - 只有标点的 OCR 噪声不参与匹配。
+- 一个译文里可以用 `|` 写多个候选，例如星期 `Mon.|Tue.|...`，命中任意一个即可。
+
+## 英文换行
+
+英文名称比中文长，在固定宽度的卡片里会折成两行（例如地图区域卡片的 `Booastrum` / `District`、咖啡菜单的 `Tin Master` / `Special`），OCR 会拆成两个结果。
+`ocr_utils.merge_wrapped_lines` 把上下紧挨、水平有重叠的文字框合并成一个；左右相邻的文本不会合并。游戏语言非中文时使用：画面区域文字匹配（`screen_utils`，单行匹配不上时再用合并结果）、地图选区域与地图画面判断、咖啡选择。
 
 ## 缺少翻译
 

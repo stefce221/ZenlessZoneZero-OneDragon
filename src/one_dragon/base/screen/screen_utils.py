@@ -7,13 +7,26 @@ from cv2.typing import MatLike
 
 from one_dragon.base.geometry.point import Point
 from one_dragon.base.matcher.match_result import MatchResult
+from one_dragon.base.matcher.ocr import ocr_utils
 from one_dragon.base.screen.screen_area import ScreenArea
 from one_dragon.base.screen.screen_info import ScreenInfo
-from one_dragon.utils import cv2_utils, str_utils
+from one_dragon.utils import cv2_utils, i18_utils, str_utils
 from one_dragon.utils.i18_utils import gt
 
 if TYPE_CHECKING:
     from one_dragon.base.operation.one_dragon_context import OneDragonContext
+
+
+def _with_wrapped_lines(ocr_result_list: list) -> list:
+    """
+    游戏语言非中文时 在 OCR 结果后追加「上下折行合并」后的结果
+    英文按钮文字较长 常折成两行（如 Business / Performance） 单行结果匹配不上完整文本
+    中文时原样返回
+    """
+    if i18_utils.get_game_lang() == 'zh':
+        return ocr_result_list
+    merged = [r for r in ocr_utils.merge_wrapped_lines(ocr_result_list) if r.data not in {o.data for o in ocr_result_list}]
+    return list(ocr_result_list) + merged
 
 
 class OcrClickResultEnum(Enum):
@@ -115,7 +128,7 @@ def find_area_in_screen_binary(
             crop_first=crop_first,
         )
 
-        for ocr_result in ocr_result_list:
+        for ocr_result in _with_wrapped_lines(ocr_result_list):
             if str_utils.find_by_lcs(gt(area.text, 'game'), ocr_result.data, percent=area.lcs_percent):
                 find = True
                 break
@@ -169,7 +182,7 @@ def find_area_in_screen(
             crop_first=crop_first,
         )
 
-        for ocr_result in ocr_result_list:
+        for ocr_result in _with_wrapped_lines(ocr_result_list):
             if str_utils.find_by_lcs(gt(area.text, 'game'), ocr_result.data, percent=area.lcs_percent):
                 find = True
                 break
@@ -264,7 +277,7 @@ def find_and_click_area(
             crop_first=crop_first,
         )
 
-        for ocr_result in ocr_result_list:
+        for ocr_result in _with_wrapped_lines(ocr_result_list):
             if str_utils.find_by_lcs(gt(area.text, 'game'), ocr_result.data, percent=area.lcs_percent):
                 if ctx.controller.click(ocr_result.center, pc_alt=area.pc_alt, gamepad_key=area.gamepad_key):
                     return OcrClickResultEnum.OCR_CLICK_SUCCESS
@@ -517,7 +530,7 @@ def find_by_ocr(
     )
 
     to_click: Point | None = None
-    for ocr_result in ocr_result_list:
+    for ocr_result in _with_wrapped_lines(ocr_result_list):
         if str_utils.find_by_lcs(gt(target_cn, 'game'), ocr_result.data, percent=lcs_percent):
             to_click = ocr_result.center
             break

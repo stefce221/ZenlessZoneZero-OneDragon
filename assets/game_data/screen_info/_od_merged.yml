@@ -7017,9 +7017,9 @@
   - area_name: 刮刮卡
     id_mark: false
     pc_rect:
-    - 94
-    - 956
-    - 172
+    - 50
+    - 950
+    - 230
     - 1050
     text: 刮刮卡
     lcs_percent: 0.5
@@ -8140,10 +8140,10 @@
   - area_name: 选择宣传员
     id_mark: false
     pc_rect:
-    - 104
-    - 1006
+    - 88
+    - 1000
     - 420
-    - 1050
+    - 1056
     text: 选择宣传员
     lcs_percent: 0.5
     template_sub_dir: ''
@@ -8154,10 +8154,10 @@
   - area_name: 换下
     id_mark: false
     pc_rect:
-    - 1628
-    - 1004
-    - 1816
-    - 1052
+    - 1580
+    - 1000
+    - 1830
+    - 1056
     text: 换下
     lcs_percent: 1.0
     template_sub_dir: ''
@@ -8210,10 +8210,10 @@
   - area_name: 正在营业
     id_mark: false
     pc_rect:
-    - 1536
-    - 950
-    - 1792
-    - 998
+    - 1520
+    - 945
+    - 1830
+    - 1004
     text: 正在营业
     lcs_percent: 0.75
     template_sub_dir: ''

@@ -2,10 +2,11 @@ from typing import ClassVar
 
 from cv2.typing import MatLike
 
+from one_dragon.base.matcher.ocr import ocr_utils
 from one_dragon.base.operation.operation_edge import node_from
 from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
-from one_dragon.utils import str_utils
+from one_dragon.utils import i18_utils, str_utils
 from one_dragon.utils.i18_utils import gt
 from zzz_od.context.zzz_context import ZContext
 from zzz_od.operation.back_to_normal_world import BackToNormalWorld
@@ -107,6 +108,10 @@ class Transport(ZOperation):
         area_name_cnt: int = 0
         tp_name_cnt: int = 0
         ocr_result_map = self.ctx.ocr.run_ocr(screen)
+        if i18_utils.get_game_lang() != 'zh':
+            # 英文区域名会在卡片里折成两行 合并后再匹配
+            merged_list = ocr_utils.merge_wrapped_lines([mr for mrl in ocr_result_map.values() for mr in mrl])
+            ocr_result_map = {mr.data: [mr] for mr in merged_list}
         for ocr_result, mrl in ocr_result_map.items():
             area_idx: int = str_utils.find_best_match_by_difflib(ocr_result, area_name_list)
             if area_idx is not None and area_idx >= 0:

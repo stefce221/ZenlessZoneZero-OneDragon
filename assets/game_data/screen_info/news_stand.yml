@@ -6,9 +6,9 @@ area_list:
 - area_name: 刮刮卡
   id_mark: false
   pc_rect:
-  - 94
-  - 956
-  - 172
+  - 50
+  - 950
+  - 230
   - 1050
   text: 刮刮卡
   lcs_percent: 0.5

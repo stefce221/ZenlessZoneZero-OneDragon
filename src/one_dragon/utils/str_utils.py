@@ -15,6 +15,8 @@ _ALTERNATIVE_SEPARATOR: str = '|'
 
 # 非中文目标的 LCS 最低阈值。英文字母重复率高 低阈值容易误匹配 例如 Start 和 Store
 _LATIN_MIN_LCS_PERCENT: float = 0.7
+# 非中文时 difflib 相似度的最低要求 英文单词之间容易凑出相同字母 0.6 会把 Trial 认成 Thracian
+_LATIN_MIN_DIFFLIB_CUTOFF: float = 0.75
 
 
 def _is_latin_mode() -> bool:
@@ -60,7 +62,8 @@ def get_close_matches(word: str, possibilities: list[str], n: int = 3, cutoff: f
     if len(norm_word) == 0:  # 只有标点的 OCR 噪声 不参与匹配
         return []
     norm_possibilities = _normalize_list(possibilities)
-    norm_results = difflib.get_close_matches(norm_word, [i for i in norm_possibilities if len(i) > 0], n=n, cutoff=cutoff)
+    norm_results = difflib.get_close_matches(norm_word, [i for i in norm_possibilities if len(i) > 0], n=n,
+                                             cutoff=max(cutoff, _LATIN_MIN_DIFFLIB_CUTOFF))
     results: list[str] = []
     used_idx: set[int] = set()
     for norm_result in norm_results:
@@ -271,7 +274,8 @@ def find_best_match_by_difflib(word: str, target_word_list: List[str], cutoff=0.
         if len(norm_word) == 0:  # 只有标点的 OCR 噪声 不参与匹配
             return None
         norm_list = _normalize_list(target_word_list)
-        results = difflib.get_close_matches(norm_word, [i for i in norm_list if len(i) > 0], n=1, cutoff=cutoff)
+        results = difflib.get_close_matches(norm_word, [i for i in norm_list if len(i) > 0], n=1,
+                                            cutoff=max(cutoff, _LATIN_MIN_DIFFLIB_CUTOFF))
         if results is not None and len(results) > 0:
             return norm_list.index(results[0])
         return None

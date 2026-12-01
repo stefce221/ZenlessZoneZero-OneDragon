@@ -6,15 +6,15 @@ msgstr ""
 
 #. game_data/agent/soldier_11.yml: agent_name
 msgid "11号"
-msgstr ""
+msgstr "Soldier 11"
 
 #. game_data/map_area.yml: tp_list
 msgid "404入口"
-msgstr ""
+msgstr "404 Entrance"
 
 #. game_data/map_area.yml: tp_list
 msgid "404演播厅"
-msgstr ""
+msgstr "404 Television Studio"
 
 #. screen_info/drive_disc_dismantle: 按钮-A及以下
 msgid "A及以下"
@@ -22,16 +22,16 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "HAND广场入口"
-msgstr ""
+msgstr "HAND Plaza Entrance"
 
 #. game_data/map_area.yml: area_name
 msgid "HAND总部"
-msgstr ""
+msgstr "HAND Headquarters"
 
 #. game_data/map_area.yml: area_name
 #. game_data/map_area.yml: tp_list
 msgid "HIA俱乐部"
-msgstr ""
+msgstr "HIA Club"
 
 #. screen_info/drive_disc_dismantle: 按钮-S及以下
 msgid "S及以下"
@@ -43,79 +43,79 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]中央制造区"
-msgstr ""
+msgstr "[Hollow] Central Production Area"
 
 #. game_data/map_area.yml: area_name
 msgid "[空洞]斯卡莫空洞"
-msgstr ""
+msgstr "[Hollow] Scamall Hollow"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]旧建筑群"
-msgstr ""
+msgstr "[Hollow] Old Building Complex"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]昔丘"
-msgstr ""
+msgstr "[Hollow] Timesworn Hills"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]沉没回廊"
-msgstr ""
+msgstr "[Hollow] Sunken Corridor"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]港口工厂旧址"
-msgstr ""
+msgstr "[Hollow] Old Port Factory"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]社区储运站"
-msgstr ""
+msgstr "[Hollow] Community Shipping Depot"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]科研院旧址"
-msgstr ""
+msgstr "[Hollow] Former Research Center"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]粗加工中心"
-msgstr ""
+msgstr "[Hollow] Rough Machining Center"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]职工社区旧址"
-msgstr ""
+msgstr "[Hollow] Former Employee Community"
 
 #. game_data/map_area.yml: area_name
 msgid "[空洞]航天城"
-msgstr ""
+msgstr "[Hollow] Aerospace City"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]航天科学站"
-msgstr ""
+msgstr "[Hollow] Aerospace Station"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]轻松公寓"
-msgstr ""
+msgstr "[Hollow] Carefree Apartments"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]辉岭石矿场"
-msgstr ""
+msgstr "[Hollow] Lumite Mine"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]辉瓷加工基地"
-msgstr ""
+msgstr "[Hollow] Porcelume Processing Base"
 
 #. game_data/map_area.yml: tp_list
 msgid "[空洞]青溟秘境"
-msgstr ""
+msgstr "[Hollow] Qingming Realm"
 
 #. game_data/map_area.yml: area_name
 msgid "[管制区]布亚斯特"
-msgstr ""
+msgstr "[Restricted Area] Booastrum"
 
 #. game_data/map_area.yml: tp_list
 msgid "[管制区]算枢局"
-msgstr ""
+msgstr "[Restricted Area] CCD|[Restricted Area] C.C.D"
 
 #. game_data/map_area.yml: tp_list
 msgid "[管制区]能源区"
-msgstr ""
+msgstr "[Restricted Area] Energy Hub"
 
 #. screen_info/suibian_temple_yumchaxian: 按钮-制造
 msgid "[获取]经营-制造"
@@ -135,7 +135,7 @@ msgstr "Typhon Slugger"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "「霸主侵蚀体·庞培」"
-msgstr ""
+msgstr "Corrupted Overlord - Pompey"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "丁尼"
@@ -143,19 +143,19 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "三Z设计工作室"
-msgstr ""
+msgstr "San-Z Studio"
 
 #. game_data/map_area.yml: tp_list
 msgid "上层区域"
-msgstr ""
+msgstr "Upper Level"
 
 #. screen_info/random_play: 上架
 msgid "上架"
-msgstr ""
+msgstr "Add"
 
 #. screen_info/random_play: 上架筛选
 msgid "上架筛选"
-msgstr ""
+msgstr "Filter"
 
 #. screen_info/combat_simulation: 下一步
 #. screen_info/common_deploy: 按钮-下一步
@@ -172,7 +172,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "下层区域"
-msgstr ""
+msgstr "Lower Level"
 
 #. screen_info/random_play: 下架
 msgid "下架"
@@ -188,7 +188,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "不掩小铺"
-msgstr ""
+msgstr "Buyan Store"
 
 #. game_data/compendium_data.yml: category_name
 #. src/zzz_od/application/intel_board/intel_board_app.py:129
@@ -207,15 +207,15 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "临界推演"
-msgstr ""
+msgstr "Threshold Simulation"
 
 #. game_data/agent/rina.yml: agent_name
 msgid "丽娜"
-msgstr ""
+msgstr "Rina"
 
 #. screen_info/ridu_weekly: 丽都周纪
 msgid "丽都周纪"
-msgstr ""
+msgstr "Ridu Weekly"
 
 #. src/zzz_od/application/city_fund/city_fund_app.py:36
 msgid "丽都城募"
@@ -243,11 +243,11 @@ msgstr "Max Engagement Today"
 
 #. game_data/map_area.yml: tp_list
 msgid "仓储区"
-msgstr ""
+msgstr "Storage Area"
 
 #. game_data/map_area.yml: tp_list
 msgid "仓储枢纽"
-msgstr ""
+msgstr "Depot Hub"
 
 #. screen_info/menu: 底部-仓库
 msgid "仓库"
@@ -290,7 +290,7 @@ msgstr "Lumberjack"
 
 #. game_data/map_area.yml: tp_list
 msgid "休闲区域"
-msgstr ""
+msgstr "Rest Area"
 
 #. game_data/compendium_data.yml: tab_name
 #. screen_info/compendium_combat: TAB-作战
@@ -337,11 +337,11 @@ msgstr ""
 
 #. game_data/map_area.yml: area_name
 msgid "光映广场"
-msgstr ""
+msgstr "Lumina Square"
 
 #. game_data/map_area.yml: tp_list
 msgid "光映站"
-msgstr ""
+msgstr "Lumina Station"
 
 #. screen_info/menu: 兑换码兑换
 msgid "兑换"
@@ -358,7 +358,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "入口通道"
-msgstr ""
+msgstr "Entrance Passage"
 
 #. screen_info/drive_disc_dismantle: 按钮-全选已弃置
 msgid "全选已弃置"
@@ -375,11 +375,11 @@ msgstr "Claim All"
 
 #. game_data/map_area.yml: area_name
 msgid "六分街"
-msgstr ""
+msgstr "Sixth Street"
 
 #. game_data/map_area.yml: tp_list
 msgid "六分街站"
-msgstr ""
+msgstr "Sixth Street Station"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -396,7 +396,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "冥宁芙·双子"
-msgstr ""
+msgstr "Twin Marionettes"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "冰属性"
@@ -445,7 +445,7 @@ msgstr "Newborn Dead End Butcher"
 
 #. screen_info/news_stand: 刮刮卡
 msgid "刮刮卡"
-msgstr ""
+msgstr "Scratch Card"
 
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_craft.py:31
 msgid "制造"
@@ -469,7 +469,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "前哨区域"
-msgstr ""
+msgstr "Outpost Area"
 
 #. screen_info/3d_map: 按钮-前往
 #. screen_info/coffee_shop: 对话框前往
@@ -519,11 +519,11 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "危局强袭战"
-msgstr ""
+msgstr "Deadly Assault"
 
 #. game_data/map_area.yml: area_name
 msgid "厄匹斯港"
-msgstr ""
+msgstr "Port Elpis"
 
 #. game_data/coffee_data.yml: coffee_name
 msgid "参汤黑咖"
@@ -565,7 +565,7 @@ msgstr ""
 
 #. game_data/agent/corin.yml: agent_name
 msgid "可琳"
-msgstr ""
+msgstr "Corin"
 
 #. screen_info/item_processing: 按钮-合成
 msgid "合成"
@@ -585,15 +585,15 @@ msgstr ""
 
 #. src/zzz_od/application/hou_hou_bakery/hou_hou_bakery_app.py:73
 msgid "同类型奖励"
-msgstr ""
+msgstr "this type of reward"
 
 #. game_data/map_area.yml: tp_list
 msgid "后勤商店"
-msgstr ""
+msgstr "Logistics Shop"
 
 #. game_data/map_area.yml: tp_list
 msgid "吼吼饼铺"
-msgstr ""
+msgstr "Roarin' Brekkies"
 
 #. screen_info/lost_void_entry: 按钮-周期
 #. screen_info/lost_void_entry_periodic: 按钮-周期
@@ -623,11 +623,11 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "咖啡店"
-msgstr ""
+msgstr "Coffee Shop"
 
 #. game_data/map_area.yml: tp_list
 msgid "哨站区域"
-msgstr ""
+msgstr "Outpost Interior"
 
 #. screen_info/suibian_temple_sales_stall: 标题-售卖铺
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_sales_stall.py:31
@@ -636,11 +636,11 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "商业街"
-msgstr ""
+msgstr "Shopping Area"
 
 #. game_data/map_area.yml: tp_list
 msgid "喵吉长官"
-msgstr ""
+msgstr "Officer Mewmew"
 
 #. screen_info/news_stand: 嗷呜标题
 msgid "嗷呜"
@@ -656,11 +656,11 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "噪点水吧"
-msgstr ""
+msgstr "Decibel Bar"
 
 #. game_data/map_area.yml: tp_list
 msgid "回声室"
-msgstr ""
+msgstr "Echo Chamber"
 
 #. screen_info/storage_wengine: 按钮-回收
 msgid "回收"
@@ -685,7 +685,7 @@ msgstr "Doppelganger - Jane"
 
 #. game_data/map_area.yml: tp_list
 msgid "大富豪商店"
-msgstr ""
+msgstr "Boojee's Store"
 
 #. screen_info/compendium: 活跃度奖励-奖励预览
 #. screen_info/lost_void_lottery: 按钮-奖励预览
@@ -694,22 +694,22 @@ msgstr "Reward Preview"
 
 #. game_data/map_area.yml: area_name
 msgid "奥蒙德研究站"
-msgstr ""
+msgstr "Omond Research Station"
 
 #. game_data/map_area.yml: tp_list
 msgid "奥蕾莉亚学院"
-msgstr ""
+msgstr "Aurelia Academy"
 
 #. game_data/map_area.yml: tp_list
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:34
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:47
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:65
 msgid "好物铺"
-msgstr ""
+msgstr "Good Goods"
 
 #. game_data/agent/nicole.yml: agent_name
 msgid "妮可"
-msgstr ""
+msgstr "Nicole"
 
 #. src/zzz_od/application/intel_board/intel_board_app.py:255
 msgid "委托代行中"
@@ -717,11 +717,11 @@ msgstr ""
 
 #. game_data/agent/anton.yml: agent_name
 msgid "安东"
-msgstr ""
+msgstr "Anton"
 
 #. game_data/agent/anby.yml: agent_name
 msgid "安比"
-msgstr ""
+msgstr "Anby"
 
 #. screen_info/battle: 战斗结果-完成
 #. screen_info/common_screen: 完成
@@ -742,7 +742,7 @@ msgstr "Combat Simulation"
 
 #. game_data/map_area.yml: tp_list
 msgid "对空六课办公室"
-msgstr ""
+msgstr "Section 6 Office"
 
 #. screen_info/shiyu_defense_select_3: 前往第一间
 #. screen_info/shiyu_defense_select_3: 前往第三间
@@ -776,11 +776,11 @@ msgstr ""
 
 #. game_data/map_area.yml: area_name
 msgid "布亚斯特城区"
-msgstr ""
+msgstr "Booastrum District"
 
 #. game_data/map_area.yml: tp_list
 msgid "布联邦雕像"
-msgstr ""
+msgstr "Interboo Statue"
 
 #. screen_info/lost_void_entry: 按钮-常规
 #. screen_info/lost_void_entry_periodic: 按钮-常规
@@ -790,7 +790,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "广场步道"
-msgstr ""
+msgstr "Plaza Walkway"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "库萨里库"
@@ -798,7 +798,7 @@ msgstr "Kusarikku"
 
 #. game_data/map_area.yml: tp_list
 msgid "度假村接待处"
-msgstr ""
+msgstr "Resort Reception"
 
 #. screen_info/city_fund: 开启丽都城募
 msgid "开启丽都城募"
@@ -822,7 +822,7 @@ msgstr ""
 
 #. screen_info/random_play: 开始营业
 msgid "开始营业"
-msgstr ""
+msgstr "Open"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "异常"
@@ -863,15 +863,15 @@ msgstr ""
 
 #. game_data/map_area.yml: area_name
 msgid "录像店"
-msgstr ""
+msgstr "Video Store"
 
 #. game_data/map_area.yml: tp_list
 msgid "录像店营业点"
-msgstr ""
+msgstr "Video Store Branch"
 
 #. game_data/map_area.yml: tp_list
 msgid "影像档案架"
-msgstr ""
+msgstr "Video Archive"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "彷徨猎手"
@@ -880,7 +880,7 @@ msgstr "Wandering Hunter"
 #. game_data/map_area.yml: tp_list
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_pawnshop.py:54
 msgid "德丰大押"
-msgstr ""
+msgstr "Devon Pawnshop"
 
 #. screen_info/restore_charge: 标题-快捷使用
 msgid "快捷使用"
@@ -981,11 +981,11 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "房间"
-msgstr ""
+msgstr "Room"
 
 #. game_data/map_area.yml: tp_list
 msgid "报刊亭"
-msgstr ""
+msgstr "Newsstand"
 
 #. screen_info/drive_disc_dismantle: 按钮-拆解
 #. screen_info/storage_drive_disc: 按钮-拆解
@@ -994,15 +994,15 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "拉面店"
-msgstr ""
+msgstr "Noodle Shop"
 
 #. game_data/map_area.yml: tp_list
 msgid "拟境湮灭战"
-msgstr ""
+msgstr "Annihilation Simulacrum"
 
 #. game_data/map_area.yml: tp_list
 msgid "拟真鏖战试炼"
-msgstr ""
+msgstr "Simulated Battle Trial"
 
 #. screen_info/normal_world: 任务追踪
 msgid "按自己的步调度过这一天"
@@ -1023,9 +1023,10 @@ msgstr ""
 msgid "挑战结果"
 msgstr ""
 
+# 已选宣传员时按钮为 Remove（未确认）；营业中时为 Currently Open，两种情况都应直接返回
 #. screen_info/random_play: 换下
 msgid "换下"
-msgstr ""
+msgstr "Currently Open|Remove"
 
 #. screen_info/lost_void_entry_periodic: 探索收集
 #. screen_info/lost_void_entry_standard: 探索收集
@@ -1042,7 +1043,7 @@ msgstr ""
 
 #. screen_info/random_play: 推荐上架
 msgid "推荐上架"
-msgstr ""
+msgstr "Recommended Tapes"
 
 #. screen_info/lost_void_gear: 按钮-携带
 msgid "携带"
@@ -1070,7 +1071,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "改装店"
-msgstr ""
+msgstr "Remodeling Shop"
 
 #. screen_info/hollow_zero_event: 放弃
 msgid "放弃"
@@ -1082,7 +1083,7 @@ msgstr ""
 
 #. game_data/map_area.yml: area_name
 msgid "斯科特哨站"
-msgstr ""
+msgstr "Scott Outpost"
 
 #. game_data/coffee_data.yml: coffee_name
 msgid "新艾利都特调"
@@ -1157,11 +1158,11 @@ msgstr "Mon.|Tue.|Wed.|Thu.|Fri.|Sat.|Sun."
 
 #. game_data/map_area.yml: area_name
 msgid "星环"
-msgstr ""
+msgstr "Starloop"
 
 #. game_data/map_area.yml: tp_list
 msgid "星环VIP包厢"
-msgstr ""
+msgstr "Starloop VIP Lounge"
 
 #. screen_info/random_play: 昨日账本
 msgid "昨日账本"
@@ -1169,7 +1170,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "智造工坊"
-msgstr ""
+msgstr "Smart Workshop"
 
 #. screen_info/menu: 底部-更多
 #. src/zzz_od/application/redemption_code/redemption_code_app.py:64
@@ -1203,7 +1204,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "未来邦布研究室"
-msgstr ""
+msgstr "Future Bangboo Laboratory"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "未知复合侵蚀体"
@@ -1211,11 +1212,11 @@ msgstr "Unknown Corruption Complex"
 
 #. game_data/agent/ben.yml: agent_name
 msgid "本"
-msgstr ""
+msgstr "Ben"
 
 #. game_data/agent/zhu_yuan.yml: agent_name
 msgid "朱鸢"
-msgstr ""
+msgstr "Zhu Yuan"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "机师与叛甲"
@@ -1223,11 +1224,11 @@ msgstr "Pilot and the Rebel Mech"
 
 #. game_data/map_area.yml: tp_list
 msgid "机械维修区"
-msgstr ""
+msgstr "Maintenance Area"
 
 #. game_data/map_area.yml: tp_list
 msgid "杂货店"
-msgstr ""
+msgstr "Convenience Store"
 
 #. screen_info/storage_material: 标题-材料道具
 msgid "材料道具"
@@ -1248,11 +1249,11 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "柜台"
-msgstr ""
+msgstr "Counter"
 
 #. src/zzz_od/application/hou_hou_bakery/hou_hou_bakery_app.py:86
 msgid "查看今天"
-msgstr ""
+msgstr "check today's card"
 
 #. src/zzz_od/application/random_play/random_play_app.py:112
 msgid "查看经营状况"
@@ -1264,11 +1265,11 @@ msgstr ""
 
 #. game_data/agent/grace.yml: agent_name
 msgid "格莉丝"
-msgstr ""
+msgstr "Grace"
 
 #. game_data/map_area.yml: tp_list
 msgid "桶之贤者"
-msgstr ""
+msgstr "Sage in a Barrel"
 
 #. screen_info/suibian_temple_boobox: 次数用尽
 msgid "次数用尽"
@@ -1276,7 +1277,7 @@ msgstr ""
 
 #. screen_info/random_play: 正在营业
 msgid "正在营业"
-msgstr ""
+msgstr "Currently Open"
 
 #. src/zzz_od/application/commission_assistant/commission_assistant_app.py:527
 msgid "正确时机点击按键上鱼"
@@ -1284,15 +1285,15 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "步行区域"
-msgstr ""
+msgstr "Pedestrian Area"
 
 #. screen_info/news_stand: 每日可刮取一次
 msgid "每日可刮取一次"
-msgstr ""
+msgstr "Scratch once per day"
 
 #. src/zzz_od/application/hou_hou_bakery/hou_hou_bakery_app.py:94
 msgid "每日可领取一次"
-msgstr ""
+msgstr "Claim one Snack Surprise Box daily"
 
 #. screen_info/compendium: 每日怪物卡双倍掉落次数
 msgid "每日怪物卡双倍掉落次数"
@@ -1300,15 +1301,15 @@ msgstr ""
 
 #. game_data/agent/billy.yml: agent_name
 msgid "比利"
-msgstr ""
+msgstr "Billy"
 
 #. game_data/map_area.yml: tp_list
 msgid "水色幻影水族馆"
-msgstr ""
+msgstr "Aqua Mirage Aquarium"
 
 #. game_data/map_area.yml: tp_list
 msgid "汀曼咖啡"
-msgstr ""
+msgstr "Tin Master's Coffee"
 
 #. screen_info/coffee_shop: 对话框标题-汀曼大师
 msgid "汀曼大师"
@@ -1316,7 +1317,7 @@ msgstr ""
 
 #. game_data/coffee_data.yml: coffee_name
 msgid "汀曼特调"
-msgstr ""
+msgstr "Tin Master Special"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "汉斯·蓄能型"
@@ -1336,15 +1337,15 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "治安局办事处"
-msgstr ""
+msgstr "Public Security Office"
 
 #. game_data/map_area.yml: tp_list
 msgid "泅珑围"
-msgstr ""
+msgstr "Sailume Bay"
 
 #. game_data/agent/piper.yml: agent_name
 msgid "派派"
-msgstr ""
+msgstr "Piper"
 
 #. screen_info/suibian_temple_entry: 按钮-派驻邦布
 msgid "派驻邦布"
@@ -1352,7 +1353,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "流光大厅"
-msgstr ""
+msgstr "Luminous Hall"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "流明"
@@ -1360,7 +1361,7 @@ msgstr ""
 
 #. game_data/coffee_data.yml: coffee_name
 msgid "浓缩咖啡"
-msgstr ""
+msgstr "Espresso"
 
 #. src/zzz_od/hollow_zero/event/remove_corruption.py:23
 msgid "清除"
@@ -1372,11 +1373,11 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "渡口哨站"
-msgstr ""
+msgstr "Port Outpost"
 
 #. game_data/map_area.yml: tp_list
 msgid "港口步道"
-msgstr ""
+msgstr "Port Promenade"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "游侠与守卫"
@@ -1397,7 +1398,7 @@ msgstr ""
 
 #. game_data/map_area.yml: area_name
 msgid "澄辉坪"
-msgstr ""
+msgstr "Failume Heights"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "火属性"
@@ -1427,7 +1428,7 @@ msgstr "Press to Play"
 #. screen_info/coffee_shop: 点单
 #. screen_info/noodle_shop: 点单
 msgid "点单"
-msgstr ""
+msgstr "Order"
 
 #. screen_info/intel_board: 点数兑换
 msgid "点数兑换"
@@ -1435,19 +1436,19 @@ msgstr ""
 
 #. game_data/map_area.yml: area_name
 msgid "热望角"
-msgstr ""
+msgstr "Reverb Arena"
 
 #. game_data/map_area.yml: tp_list
 msgid "热焰冲浪"
-msgstr ""
+msgstr "Blazing Waves"
 
 #. game_data/map_area.yml: tp_list
 msgid "煮釜火锅店"
-msgstr ""
+msgstr "Simmer Hot Pot Restaurant"
 
 #. game_data/map_area.yml: tp_list
 msgid "片刻闲"
-msgstr ""
+msgstr "Cuppa Moment"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "物理"
@@ -1498,19 +1499,19 @@ msgstr "Sanguine Sweeper"
 
 #. game_data/agent/nekomata.yml: agent_name
 msgid "猫又"
-msgstr ""
+msgstr "Nekomata"
 
 #. game_data/map_area.yml: tp_list
 msgid "玩具店"
-msgstr ""
+msgstr "Gadget Store"
 
 #. game_data/map_area.yml: tp_list
 msgid "环岛射击"
-msgstr ""
+msgstr "Archipelago Shoot"
 
 #. game_data/agent/koleda.yml: agent_name
 msgid "珂蕾妲"
-msgstr ""
+msgstr "Koleda"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "琢光测试"
@@ -1522,7 +1523,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "电影院"
-msgstr ""
+msgstr "Cinema"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -1531,7 +1532,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "电玩店"
-msgstr ""
+msgstr "Arcade"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "疯子与追随者"
@@ -1578,7 +1579,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "研发中心"
-msgstr ""
+msgstr "R&D Center"
 
 #. screen_info/enter_game: 切换账号确定
 #. screen_info/enter_game: 按钮-退出登录-确定
@@ -1656,7 +1657,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "空洞墨利诺厄入口"
-msgstr ""
+msgstr "Melinoe Hollow Entrance"
 
 #. src/zzz_od/hollow_zero/hollow_runner.py:57
 msgid "空洞操作器"
@@ -1676,7 +1677,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "算枢广场"
-msgstr ""
+msgstr "CCD Square"
 
 #. game_data/coffee_data.yml: coffee_name
 msgid "红茶拿提"
@@ -1696,7 +1697,7 @@ msgstr ""
 
 #. screen_info/random_play: 经营状况
 msgid "经营状况"
-msgstr ""
+msgstr "Business Performance"
 
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:111
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:62
@@ -1705,7 +1706,7 @@ msgstr ""
 
 #. game_data/map_area.yml: area_name
 msgid "绮梦度假村"
-msgstr ""
+msgstr "Fantasy Resort"
 
 #. screen_info/menu: 底部-绳网
 msgid "绳网"
@@ -1717,7 +1718,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "缆车-澄辉坪站"
-msgstr ""
+msgstr "Cable Car: Failume Heights Station"
 
 #. screen_info/suibian_temple_boobox: 按钮-聘用
 msgid "聘用"
@@ -1787,31 +1788,31 @@ msgstr "Thracian"
 
 #. game_data/map_area.yml: tp_list
 msgid "艾玫尔中央公园"
-msgstr ""
+msgstr "Emerald Central Park"
 
 #. game_data/agent/ellen.yml: agent_name
 msgid "艾莲"
-msgstr ""
+msgstr "Ellen"
 
 #. game_data/map_area.yml: tp_list
 msgid "芝托邦餐厅"
-msgstr ""
+msgstr "Cheesetopia"
 
 #. game_data/map_area.yml: area_name
 msgid "芭莱大厦前"
-msgstr ""
+msgstr "Ballet Twins Road"
 
 #. game_data/map_area.yml: tp_list
 msgid "花店"
-msgstr ""
+msgstr "Flower Shop"
 
 #. game_data/agent/soukaku.yml: agent_name
 msgid "苍角"
-msgstr ""
+msgstr "Soukaku"
 
 #. game_data/agent/lycaon.yml: agent_name
 msgid "莱卡恩"
-msgstr ""
+msgstr "Lycaon"
 
 #. screen_info/combat_simulation: 战斗结果-获得
 #. screen_info/item_processing_obtained: 标题-获得
@@ -1857,7 +1858,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "览海道"
-msgstr ""
+msgstr "Seagaze Road"
 
 #. game_data/coffee_data.yml: tab_name
 #. game_data/compendium_data.yml: tab_name
@@ -1888,11 +1889,11 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "调查员培训课"
-msgstr ""
+msgstr "Investigator Training Course"
 
 #. game_data/map_area.yml: tp_list
 msgid "贝克福德街"
-msgstr ""
+msgstr "Beckford Street"
 
 #. screen_info/enter_game: 国服-账号密码
 #. screen_info/enter_game: 国服-账号密码-新
@@ -1915,11 +1916,11 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "车库"
-msgstr ""
+msgstr "Parking Lot"
 
 #. game_data/map_area.yml: tp_list
 msgid "辉金中枢"
-msgstr ""
+msgstr "Porcelloy Hub"
 
 #. screen_info/enter_game: 国际服-密码输入区域
 msgid "输入密码"
@@ -1931,7 +1932,7 @@ msgstr "Swiftspine and Splitclaw"
 
 #. game_data/map_area.yml: tp_list
 msgid "近海石礁"
-msgstr ""
+msgstr "Coastal Reef"
 
 #. screen_info/arcade: 蛇对蛇-加载完成
 msgid "返回"
@@ -1949,7 +1950,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "远海极钓"
-msgstr ""
+msgstr "Ocean Angling"
 
 #. src/zzz_od/application/commission_assistant/commission_assistant_app.py:528
 msgid "连点"
@@ -1962,7 +1963,7 @@ msgstr "Lost Void"
 
 #. game_data/map_area.yml: tp_list
 msgid "迷宫诡域"
-msgstr ""
+msgstr "Enigma of the Labyrinth"
 
 #. screen_info/inter_knot: 按钮-追踪
 msgid "追踪"
@@ -2007,7 +2008,7 @@ msgstr ""
 
 #. screen_info/random_play: 选择宣传员
 msgid "选择宣传员"
-msgstr ""
+msgstr "Select Promoter"
 
 #. src/zzz_od/hollow_zero/event/choose_resonium.py:21
 msgid "选择鸣徽"
@@ -2029,7 +2030,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "邦巢柜"
-msgstr ""
+msgstr "BooBox"
 
 #. src/zzz_od/hollow_zero/event/bamboo_merchant.py:31
 msgid "邦布商人"
@@ -2075,7 +2076,7 @@ msgstr ""
 
 #. game_data/map_area.yml: area_name
 msgid "野火镇"
-msgstr ""
+msgstr "Blazewood"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "铁律与狂徒"
@@ -2104,7 +2105,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "镇风地"
-msgstr ""
+msgstr "Stormguard"
 
 #. src/zzz_od/application/commission_assistant/commission_assistant_app.py:529
 msgid "长按"
@@ -2126,7 +2127,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "阿朔"
-msgstr ""
+msgstr "A-Shuo"
 
 #. src/zzz_od/hollow_zero/event/swift_supply.py:23
 msgid "降低压力值"
@@ -2139,7 +2140,7 @@ msgstr ""
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_craft.py:31
 #. ... +5
 msgid "随便观"
-msgstr ""
+msgstr "Suibian Temple"
 
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_adventure_dispatch.py:37
 msgid "随便观-游历派遣"
@@ -2147,7 +2148,7 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "随便观外庭"
-msgstr ""
+msgstr "Suibian Temple Atrium"
 
 #. screen_info/lost_void_entry_purge: 按钮-难度
 msgid "难度"
@@ -2163,11 +2164,11 @@ msgstr ""
 
 #. game_data/agent/lucy.yml: agent_name
 msgid "露西"
-msgstr ""
+msgstr "Lucy"
 
 #. game_data/map_area.yml: tp_list
 msgid "音像店"
-msgstr ""
+msgstr "Music Store"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "音擎专项"
@@ -2212,11 +2213,11 @@ msgstr ""
 #. game_data/map_area.yml: tp_list
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_yum_cha_sin.py:54
 msgid "饮茶仙"
-msgstr ""
+msgstr "Yum Cha Sin"
 
 #. game_data/map_area.yml: tp_list
 msgid "饮茶仙宴会厅"
-msgstr ""
+msgstr "Yum Cha Sin Banquet Hall"
 
 #. screen_info/drive_disc_dismantle: 标题-驱动盘拆解
 msgid "驱动"
@@ -2266,7 +2267,7 @@ msgstr ""
 
 #. game_data/map_area.yml: area_name
 msgid "黑雁工地旧址"
-msgstr ""
+msgstr "Brant Street Construction Site"
 
 #. src/zzz_od/application/hollow_zero/lost_void/context/lost_void_context.py:361
 msgid "齿轮硬币不足"
@@ -2274,4 +2275,118 @@ msgstr ""
 
 #. game_data/map_area.yml: tp_list
 msgid "齿轮街"
-msgstr ""
+msgstr "Gear Street"
+
+msgid "纪实"
+msgstr "Documentary"
+
+msgid "怀旧"
+msgstr "Retro"
+
+msgid "冒险"
+msgstr "Adventure"
+
+msgid "幻想"
+msgstr "Fantasy"
+
+msgid "喜剧"
+msgstr "Comedy"
+
+msgid "动作"
+msgstr "Action"
+
+msgid "惊悚"
+msgstr "Thriller"
+
+msgid "悬疑"
+msgstr "Suspense"
+
+msgid "访谈"
+msgstr "Interview"
+
+msgid "都市"
+msgstr "Urban"
+
+msgid "时尚"
+msgstr "Trendy"
+
+msgid "灾难"
+msgstr "Disaster"
+
+msgid "悲剧"
+msgstr "Tragic"
+
+msgid "亲情"
+msgstr "Family"
+
+msgid "广告"
+msgstr "Advert"
+
+msgid "爱情"
+msgstr "Romantic"
+
+msgid "卢西娅"
+msgstr "Lucia"
+
+msgid "席德"
+msgstr "Seed"
+
+msgid "浮波柚叶"
+msgstr "Yuzuha"
+
+msgid "仪玄"
+msgstr "Yixuan"
+
+msgid "扳机"
+msgstr "Trigger"
+
+msgid "波可娜"
+msgstr "Pulchra"
+
+msgid "伊芙琳"
+msgstr "Evelyn"
+
+msgid "耀嘉音"
+msgstr "Astra Yao"
+
+msgid "雅"
+msgstr "Miyabi"
+
+msgid "悠真"
+msgstr "Harumasa"
+
+msgid "莱特"
+msgstr "Lighter"
+
+msgid "青衣"
+msgstr "Qingyi"
+
+msgid "简"
+msgstr "Jane"
+
+msgid "赛斯"
+msgstr "Seth"
+
+msgid "凯撒"
+msgstr "Caesar"
+
+msgid "柏妮思"
+msgstr "Burnice"
+
+msgid "柳"
+msgstr "Yanagi"
+
+msgid "橘福福"
+msgstr "Ju Fufu"
+
+msgid "薇薇安"
+msgstr "Vivian"
+
+msgid "雨果"
+msgstr "Hugo"
+
+msgid "爱丽丝"
+msgstr "Alice"
+
+msgid "潘引壶"
+msgstr "Pan Yinhu"

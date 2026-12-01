@@ -1,10 +1,11 @@
 from typing import ClassVar
 
 from one_dragon.base.geometry.point import Point
+from one_dragon.base.matcher.ocr import ocr_utils
 from one_dragon.base.operation.operation_edge import node_from
 from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
-from one_dragon.utils import str_utils
+from one_dragon.utils import i18_utils, str_utils
 from one_dragon.utils.i18_utils import gt
 from zzz_od.context.zzz_context import ZContext
 from zzz_od.game_data.map_area import MapArea
@@ -67,6 +68,9 @@ class MapTransport(ZOperation):
             rect=area.rect,
             crop_first=False,
         )
+        if i18_utils.get_game_lang() != 'zh':
+            # 英文区域名较长 会在卡片里折成多行 需要合并成一个名字 否则单独一行可能误匹配到别的区域
+            ocr_result_list = ocr_utils.merge_wrapped_lines(ocr_result_list)
         # 收藏数量和排列不固定，使用 OCR 结果中最后一个主区域判断初始翻页方向。
         last_current_area_idx: int = -1
         current_area_idx_set: set[int] = set()

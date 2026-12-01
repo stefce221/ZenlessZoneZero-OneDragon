@@ -7,6 +7,7 @@ import numpy as np
 from one_dragon.base.config.config_item import get_config_item_from_enum
 from one_dragon.base.geometry.point import Point
 from one_dragon.base.matcher.match_result import MatchResultList
+from one_dragon.base.matcher.ocr import ocr_utils
 from one_dragon.base.operation.application import application_const
 from one_dragon.base.operation.operation_edge import node_from
 from one_dragon.base.operation.operation_node import operation_node
@@ -167,6 +168,12 @@ class CoffeeApp(ZApplication):
         to_ocr = cv2.bitwise_and(part, part, mask=cv2_utils.dilate(mask, 5))
 
         ocr_result_map = self.ctx.ocr.run_ocr(to_ocr)
+        if i18_utils.get_game_lang() != 'zh':
+            # 英文咖啡名较长 会在咖啡图标下方折成两行 需要把上下两行合并成一个名字
+            merged_list = ocr_utils.merge_wrapped_lines([mr for mrl in ocr_result_map.values() for mr in mrl])
+            ocr_result_map = {}
+            for mr in merged_list:
+                ocr_result_map.setdefault(mr.data, MatchResultList(only_best=False)).append(mr, auto_merge=False)
         ocr_result_list: list[str] = []
         mrl_list: list[MatchResultList] = []
         for ocr_result, mrl in ocr_result_map.items():

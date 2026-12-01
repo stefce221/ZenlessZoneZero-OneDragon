@@ -92,6 +92,40 @@ def merge_ocr_result_to_multiple_line(ocr_map, join_space: bool = True, merge_li
     return merge_ocr_result_map
 
 
+def merge_wrapped_lines(result_list: list[MatchResult]) -> list[MatchResult]:
+    """
+    把一个名字折成的上下多行合并成一个结果 用于英文等较长的文本在固定宽度里换行
+    只合并上下紧挨着、水平方向有重叠的文字框 左右相邻的文本不会合并
+    :param result_list: OCR 结果 每个结果的 data 为文字
+    :return: 合并后的结果 文字按从上到下用空格连接 位置为合并后的外接框
+    """
+    boxes = sorted(result_list, key=lambda r: r.y)
+    used: set[int] = set()
+    merged_list: list[MatchResult] = []
+    for i, first in enumerate(boxes):
+        if i in used:
+            continue
+        used.add(i)
+        texts: list[str] = [first.data]
+        x1, y1, x2, y2 = first.x, first.y, first.x + first.w, first.y + first.h
+        last = first
+        for j in range(i + 1, len(boxes)):
+            if j in used:
+                continue
+            below = boxes[j]
+            gap = below.y - (last.y + last.h)
+            overlap = min(last.x + last.w, below.x + below.w) - max(last.x, below.x)
+            if -last.h // 2 <= gap <= last.h and overlap >= min(last.w, below.w) * 0.5:
+                texts.append(below.data)
+                x1, y1 = min(x1, below.x), min(y1, below.y)
+                x2, y2 = max(x2, below.x + below.w), max(y2, below.y + below.h)
+                last = below
+                used.add(j)
+        merged = MatchResult(first.confidence, x1, y1, x2 - x1, y2 - y1, data=' '.join(texts))
+        merged_list.append(merged)
+    return merged_list
+
+
 def match_word_list_by_priority(
         ocr_result_map: dict[str, MatchResultList],
         word_list: list[str],
