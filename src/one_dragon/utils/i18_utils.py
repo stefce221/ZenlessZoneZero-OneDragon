@@ -72,7 +72,30 @@ def gt(msg: str | None, model: str = 'ui', lang: str | None = None) -> str:
     result = trans.gettext(msg) if trans is not None else msg
     if model == 'game' and lang != 'zh' and result == msg:
         _record_missing_game_text(msg, lang)
+    if model == 'ui' and lang != 'zh' and result == msg:
+        result = _ui_fallback_to_game_text(msg, lang)
     return result
+
+
+def _ui_fallback_to_game_text(msg: str, lang: str) -> str:
+    """
+    界面文本缺少翻译时 改用同语言的游戏文本翻译
+    界面上会直接显示游戏数据里的名称（代理人、副本、咖啡等） 游戏文本翻译里已有它们的游戏内英文名
+    带 | 的译文是 OCR 用的多个候选 不适合直接显示 不使用
+    """
+    if not any('一' <= c <= '鿿' for c in msg):
+        return msg
+    if 'game' not in _gt:
+        _gt['game'] = {}
+    if lang not in _gt['game']:
+        _gt['game'][lang] = get_translations('game', lang)
+    game_trans = _gt['game'][lang]
+    if game_trans is None:
+        return msg
+    game_result = game_trans.gettext(msg)
+    if game_result == msg or '|' in game_result:
+        return msg
+    return game_result
 
 
 def _record_missing_game_text(msg: str, lang: str) -> None:

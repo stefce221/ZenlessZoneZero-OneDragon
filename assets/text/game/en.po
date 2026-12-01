@@ -350,7 +350,7 @@ msgstr ""
 #. screen_info/menu_more: 按钮-兑换码
 #. src/zzz_od/application/redemption_code/redemption_code_app.py:72
 msgid "兑换码"
-msgstr ""
+msgstr "Redemption Code"
 
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_good_goods.py:86
 msgid "兑换确认"
@@ -1180,7 +1180,7 @@ msgstr "More"
 
 #. screen_info/menu_more: 标题-更多功能
 msgid "更多功能"
-msgstr ""
+msgstr "More Features"
 
 #. game_data/coffee_data.yml: coffee_name
 msgid "月壤摩咔"
@@ -1742,7 +1742,7 @@ msgstr ""
 
 #. screen_info/battle_menu: 按钮-脱离卡死
 msgid "脱离卡死"
-msgstr ""
+msgstr "Unstuck"
 
 #. screen_info/commission_assistant: 按钮-自动
 #. src/zzz_od/application/commission_assistant/commission_assistant_app.py:433
@@ -2390,3 +2390,72 @@ msgstr "Alice"
 
 msgid "潘引壶"
 msgstr "Pan Yinhu"
+
+msgid "零号安比"
+msgstr "Soldier 0 - Anby"
+
+msgid "奥菲丝"
+msgstr "Orphie"
+
+msgid "真斗"
+msgstr "Manato"
+
+msgid "伊德海莉"
+msgstr "Yidhari"
+
+msgid "琉音"
+msgstr "Dialyn"
+
+msgid "般岳"
+msgstr "Banyue"
+
+msgid "照"
+msgstr "Zhao"
+
+msgid "千夏"
+msgstr "Sunna"
+
+msgid "叶瞬光"
+msgstr "Ye Shunguang"
+
+msgid "爱芮"
+msgstr "Aria"
+
+msgid "南宫羽"
+msgstr "Nangong Yu"
+
+msgid "希希芙"
+msgstr "Cissia"
+
+msgid "普罗米娅"
+msgstr "Promeia"
+
+msgid "维琳娜"
+msgstr "Velina"
+
+msgid "佩洛伊斯"
+msgstr "Pyrois"
+
+msgid "星辉比利"
+msgstr "Starlight Billy"
+
+msgid "诺姆"
+msgstr "Norma"
+
+msgid "蕾米埃尔"
+msgstr "Remielle"
+
+msgid "希格莉德"
+msgstr "Sigrid"
+
+msgid "克拉蕾"
+msgstr "Claret"
+
+msgid "洛克茜"
+msgstr "Roxy"
+
+msgid "菲欧妮"
+msgstr "Phoenix"
+
+msgid "赛维里安"
+msgstr "Severian"

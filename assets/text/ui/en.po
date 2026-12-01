@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,7 +26,9 @@ msgid "语言切换"
 msgstr "Language Switch"
 
 msgid "语言切换成功，需要重启应用程序以生效"
-msgstr "Language changed successfully. Please restart the application for changes to take effect."
+msgstr ""
+"Language changed successfully. Please restart the application for changes to"
+" take effect."
 
 msgid "界面语言"
 msgstr "UI Language"
@@ -230,7 +233,6 @@ msgstr "UI Theme"
 msgid "主页公告"
 msgstr "Homepage Announcement"
 
-
 msgid "版本海报"
 msgstr "Version Poster"
 
@@ -337,10 +339,13 @@ msgstr "Start Recording"
 
 # 游戏设置
 msgid "使用默认队伍名称出现错选时 可更改名字解决"
-msgstr "Change team names to resolve wrong selection when using default team names"
+msgstr ""
+"Change team names to resolve wrong selection when using default team names"
 
 msgid "本页代理人可在游戏助手中自动识别，设置仅作用于避免式舆防卫战选择配队冲突"
-msgstr "Agents on this page can be auto-recognized in game assistant, settings only work to avoid team selection conflicts in Shiyu Defense"
+msgstr ""
+"Agents on this page can be auto-recognized in game assistant, settings only "
+"work to avoid team selection conflicts in Shiyu Defense"
 
 msgid "！设置皮肤以正常使用自动战斗功能 ！"
 msgstr "! Set outfits to use auto-battle function properly !"
@@ -349,7 +354,9 @@ msgid "切换 HDR 状态"
 msgstr "Toggle HDR Status"
 
 msgid "仅影响手动启动游戏，一条龙启动游戏会自动禁用 HDR"
-msgstr "Only affects manual game launch, OneDragon will auto-disable HDR when launching"
+msgstr ""
+"Only affects manual game launch, OneDragon will auto-disable HDR when "
+"launching"
 
 msgid "窗口尺寸"
 msgstr "Window Size"
@@ -644,7 +651,9 @@ msgid "已同步代码"
 msgstr "Code Synced"
 
 msgid "更新后需重启脚本生效。如不能运行，尝试使用安装器更新运行依赖，或更新安装器"
-msgstr "Restart required after update. If unable to run, try updating dependencies with installer or update installer itself"
+msgstr ""
+"Restart required after update. If unable to run, try updating dependencies "
+"with installer or update installer itself"
 
 # 安装相关
 msgid "安装指南"
@@ -664,7 +673,8 @@ msgid "复制截图到剪贴板"
 msgstr "Copy Screenshot to Clipboard"
 
 msgid "按下截图按键时，自动将截图复制到剪贴板"
-msgstr "Automatically copy screenshot to clipboard when screenshot key is pressed"
+msgstr ""
+"Automatically copy screenshot to clipboard when screenshot key is pressed"
 
 msgid "Git相关"
 msgstr "Git Related"
@@ -750,3 +760,6 @@ msgstr "Custom Homepage Background"
 
 msgid "设置后重启脚本生效"
 msgstr "Restart script for changes to take effect"
+
+msgid "区域"
+msgstr "Area"
