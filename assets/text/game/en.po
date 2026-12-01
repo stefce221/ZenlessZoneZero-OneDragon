@@ -164,7 +164,7 @@ msgstr "Filter"
 #. screen_info/lost_void_entry: 按钮-下一步
 #. ... +3
 msgid "下一步"
-msgstr ""
+msgstr "Next"
 
 #. screen_info/shiyu_defense: 战斗结束-下一防线
 msgid "下一防线"
@@ -392,7 +392,7 @@ msgstr ""
 
 #. screen_info/battle: 战斗结果-再来一次
 msgid "再来一次"
-msgstr ""
+msgstr "Let's do it again!"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "冥宁芙·双子"
@@ -414,7 +414,7 @@ msgstr ""
 #. src/zzz_od/application/intel_board/intel_board_app.py:242
 #. ... +1
 msgid "出战"
-msgstr ""
+msgstr "Deploy"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "击破"
@@ -500,7 +500,7 @@ msgstr ""
 
 #. screen_info/notorious_hunt: 剩余奖励次数
 msgid "剩余奖励次数"
-msgstr ""
+msgstr "Remaining rewards"
 
 #. screen_info/common_screen: 左上角-区域
 msgid "区域"
@@ -728,7 +728,7 @@ msgstr "Anby"
 #. screen_info/hollow_zero_event: 通关-完成
 #. screen_info/lost_void_battle_result: 按钮-完成
 msgid "完成"
-msgstr ""
+msgstr "Complete"
 
 #. screen_info/suibian_temple_yumchaxian: 按钮-定期采办
 msgid "定期采办"
@@ -1010,18 +1010,18 @@ msgstr ""
 
 #. screen_info/combat_simulation: 挑战奖励
 msgid "挑战奖励"
-msgstr ""
+msgstr "Challenge Reward"
 
 #. screen_info/combat_simulation: 挑战等级
 msgid "挑战等级"
-msgstr ""
+msgstr "Level"
 
 #. screen_info/battle_result_fail: 标题-挑战结果
 #. screen_info/fishing: 标题-挑战结果
 #. screen_info/hollow_zero_battle: 挑战结果
 #. screen_info/lost_void_battle_result: 标题-挑战结果
 msgid "挑战结果"
-msgstr ""
+msgstr "Challenge Results"
 
 # 已选宣传员时按钮为 Remove（未确认）；营业中时为 Currently Open，两种情况都应直接返回
 #. screen_info/random_play: 换下
@@ -1850,7 +1850,7 @@ msgstr ""
 #. screen_info/lost_void_entry_purge: 按钮-街区
 #. ... +6
 msgid "街区"
-msgstr ""
+msgstr "City"
 
 #. src/zzz_od/operation/arcade/arcade_start_game.py:61
 msgid "街机模式"
@@ -1885,7 +1885,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_name
 msgid "调查专项"
-msgstr ""
+msgstr "Investigation Specialization"
 
 #. game_data/map_area.yml: tp_list
 msgid "调查员培训课"
@@ -1906,13 +1906,13 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_name
 msgid "赏金专项"
-msgstr ""
+msgstr "Bounty Specialization"
 
 #. screen_info/coffee_shop: 点单后跳过
 #. screen_info/suibian_temple_boobox: 按钮-跳过
 #. src/zzz_od/application/commission_assistant/commission_assistant_app.py:451
 msgid "跳过"
-msgstr ""
+msgstr "Skip"
 
 #. game_data/map_area.yml: tp_list
 msgid "车库"
@@ -2000,7 +2000,7 @@ msgstr ""
 #. src/zzz_od/hollow_zero/event/choose_resonium.py:47
 #. src/zzz_od/operation/compendium/notorious_hunt_move.py:142
 msgid "选择"
-msgstr ""
+msgstr "Select"
 
 #. src/zzz_od/operation/compendium/compendium_choose_mission_type.py:33
 msgid "选择副本类型"
@@ -2101,7 +2101,7 @@ msgstr "Sharp Fang and Blunt Axe"
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "镀剂专项"
-msgstr ""
+msgstr "Plating Agent Specialization"
 
 #. game_data/map_area.yml: tp_list
 msgid "镇风地"
@@ -2172,7 +2172,7 @@ msgstr "Music Store"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "音擎专项"
-msgstr ""
+msgstr "W-Engine Specialization"
 
 #. screen_info/storage_wengine: 标题-音擎仓库
 msgid "音擎仓库"
@@ -2196,7 +2196,7 @@ msgstr ""
 #. screen_info/menu_more: 按钮-预备编队
 #. src/zzz_od/application/intel_board/intel_board_app.py:206
 msgid "预备编队"
-msgstr ""
+msgstr "Preset Config"
 
 #. screen_info/ridu_weekly: 领取
 msgid "领取"

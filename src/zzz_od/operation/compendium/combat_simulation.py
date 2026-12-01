@@ -2,13 +2,15 @@ import time
 from typing import ClassVar
 
 from one_dragon.base.geometry.point import Point
+from one_dragon.base.matcher.match_result import MatchResultList
+from one_dragon.base.matcher.ocr import ocr_utils
 from one_dragon.base.operation.application import application_const
 from one_dragon.base.operation.operation import Operation
 from one_dragon.base.operation.operation_edge import node_from
 from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_notify import NotifyTiming, node_notify
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
-from one_dragon.utils import cv2_utils, str_utils
+from one_dragon.utils import cv2_utils, i18_utils, str_utils
 from one_dragon.utils.i18_utils import gt
 from one_dragon.utils.log_utils import log
 from zzz_od.application.charge_plan import charge_plan_const
@@ -153,6 +155,17 @@ class CombatSimulation(ZOperation):
             for ocr_result, mrl in ocr_result_map.items():
                 ocr_word_list.append(ocr_result)
                 mrl_list.append(mrl)
+
+            # 英文副本名在卡片里会折成两行 合并后再匹配
+            if i18_utils.get_game_lang() != 'zh':
+                merged_list = ocr_utils.merge_wrapped_lines([mr for mrl in ocr_result_map.values() for mr in mrl])
+                ocr_word_list = []
+                mrl_list = []
+                for mr in merged_list:
+                    merged_mrl = MatchResultList(only_best=False)
+                    merged_mrl.append(mr, auto_merge=False)
+                    ocr_word_list.append(mr.data)
+                    mrl_list.append(merged_mrl)
 
             # 有副本名字太接近 需要额外区分 例如 '击破演练', '命破演练'
             cutoff = 0.8

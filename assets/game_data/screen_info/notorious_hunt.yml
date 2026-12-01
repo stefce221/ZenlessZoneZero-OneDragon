@@ -159,9 +159,9 @@ area_list:
 - area_name: 剩余奖励次数
   id_mark: false
   pc_rect:
-  - 1380
+  - 1260
   - 1004
-  - 1506
+  - 1580
   - 1050
   text: 剩余奖励次数
   lcs_percent: 0.5

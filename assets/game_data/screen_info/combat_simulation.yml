@@ -89,7 +89,7 @@ area_list:
 - area_name: 挑战等级
   id_mark: false
   pc_rect:
-  - 1454
+  - 1380
   - 26
   - 1586
   - 80
