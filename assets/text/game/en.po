@@ -127,11 +127,11 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "「征服者」"
-msgstr ""
+msgstr "Conqueror"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "「提丰·重击者型」"
-msgstr ""
+msgstr "Typhon Slugger"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "「霸主侵蚀体·庞培」"
@@ -194,7 +194,7 @@ msgstr ""
 #. src/zzz_od/application/intel_board/intel_board_app.py:129
 #. src/zzz_od/operation/compendium/expert_challenge.py:42
 msgid "专业挑战室"
-msgstr ""
+msgstr "Expert Challenge"
 
 #. src/zzz_od/hollow_zero/event/full_in_bag.py:23
 #. src/zzz_od/hollow_zero/event/full_in_bag.py:35
@@ -239,7 +239,7 @@ msgstr ""
 
 #. screen_info/compendium: 今日最大活跃度
 msgid "今日最大活跃度"
-msgstr ""
+msgstr "Max Engagement Today"
 
 #. game_data/map_area.yml: tp_list
 msgid "仓储区"
@@ -256,7 +256,7 @@ msgstr "Storage"
 #. game_data/coffee_data.yml: mission_type_name
 #. game_data/compendium_data.yml: mission_type_name
 msgid "代理人技能"
-msgstr ""
+msgstr "Agent Skill"
 
 #. game_data/compendium_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_type_name
@@ -266,7 +266,7 @@ msgstr ""
 #. game_data/coffee_data.yml: mission_type_name
 #. game_data/compendium_data.yml: mission_type_name
 msgid "代理人晋升"
-msgstr ""
+msgstr "Agent Promotion"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "代理人经验"
@@ -282,11 +282,11 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "伏龙与战车"
-msgstr ""
+msgstr "Dragon Taming Chariot"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "伐木机"
-msgstr ""
+msgstr "Lumberjack"
 
 #. game_data/map_area.yml: tp_list
 msgid "休闲区域"
@@ -299,7 +299,7 @@ msgstr ""
 #. screen_info/compendium_tactics: TAB-作战
 #. ... +1
 msgid "作战"
-msgstr ""
+msgstr "Combat"
 
 #. screen_info/lost_void_entry_standard: 作战潜能
 msgid "作战潜能"
@@ -441,7 +441,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "初生死路屠夫"
-msgstr ""
+msgstr "Newborn Dead End Butcher"
 
 #. screen_info/news_stand: 刮刮卡
 msgid "刮刮卡"
@@ -476,7 +476,7 @@ msgstr ""
 #. screen_info/combat_simulation: 战斗结果-获得-前往
 #. src/zzz_od/operation/compendium/compendium_choose_mission_type.py:145
 msgid "前往"
-msgstr ""
+msgstr "Go"
 
 #. src/zzz_od/application/hollow_zero/lost_void/operation/lost_void_run_level.py:1153
 msgid "前往下一个区域"
@@ -492,7 +492,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "剧变节点"
-msgstr ""
+msgstr "Disputed Node"
 
 #. screen_info/shiyu_defense: 领取奖励-界面
 msgid "剧变节点奖励领取"
@@ -510,7 +510,7 @@ msgstr ""
 #. game_data/compendium_data.yml: category_name
 #. src/zzz_od/operation/compendium/area_patrol.py:43
 msgid "区域巡防"
-msgstr ""
+msgstr "Area Patrol"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -539,11 +539,11 @@ msgstr ""
 #. screen_info/restore_charge: 取消
 #. screen_info/suibian_temple_boobox: 取消
 msgid "取消"
-msgstr ""
+msgstr "Cancel"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "口舌与刀兵"
-msgstr ""
+msgstr "Words and Weapons"
 
 #. src/zzz_od/application/scratch_card/scratch_card_app.py:86
 msgid "只是来看刮刮卡和报纸"
@@ -607,7 +607,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: category_name
 msgid "周期征讨"
-msgstr ""
+msgstr "Periodic Conquest"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "命破"
@@ -672,16 +672,16 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "基塔布鲁"
-msgstr ""
+msgstr "Girtablullu"
 
 #. game_data/coffee_data.yml: mission_type_name
 #. game_data/compendium_data.yml: mission_type_name
 msgid "基础材料"
-msgstr ""
+msgstr "Basic Material"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "多佩冈亚·简"
-msgstr ""
+msgstr "Doppelganger - Jane"
 
 #. game_data/map_area.yml: tp_list
 msgid "大富豪商店"
@@ -690,7 +690,7 @@ msgstr ""
 #. screen_info/compendium: 活跃度奖励-奖励预览
 #. screen_info/lost_void_lottery: 按钮-奖励预览
 msgid "奖励预览"
-msgstr ""
+msgstr "Reward Preview"
 
 #. game_data/map_area.yml: area_name
 msgid "奥蒙德研究站"
@@ -738,7 +738,7 @@ msgstr ""
 #. game_data/compendium_data.yml: category_name
 #. src/zzz_od/operation/compendium/combat_simulation.py:49
 msgid "实战模拟室"
-msgstr ""
+msgstr "Combat Simulation"
 
 #. game_data/map_area.yml: tp_list
 msgid "对空六课办公室"
@@ -794,7 +794,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "库萨里库"
-msgstr ""
+msgstr "Kusarikku"
 
 #. game_data/map_area.yml: tp_list
 msgid "度假村接待处"
@@ -841,7 +841,7 @@ msgstr ""
 #. game_data/compendium_data.yml: category_name
 #. src/zzz_od/application/shiyu_defense/shiyu_defense_battle.py:37
 msgid "式舆防卫战"
-msgstr ""
+msgstr "Shiyu Defense"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "强攻"
@@ -875,7 +875,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "彷徨猎手"
-msgstr ""
+msgstr "Wandering Hunter"
 
 #. game_data/map_area.yml: tp_list
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_pawnshop.py:54
@@ -904,11 +904,11 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "怪兽与怪客"
-msgstr ""
+msgstr "Monster and Weirdo"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "怪兽二重奏"
-msgstr ""
+msgstr "Monster Duet"
 
 #. screen_info/shiyu_defense_select_3: 本期最佳总分
 msgid "总分"
@@ -920,17 +920,17 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "恶名·杜拉罕"
-msgstr ""
+msgstr "Notorious - Dullahan"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "恶名·装甲哈提"
-msgstr ""
+msgstr "Notorious - Armored Hati"
 
 #. game_data/compendium_data.yml: category_name
 #. src/zzz_od/application/intel_board/intel_board_app.py:122
 #. src/zzz_od/operation/compendium/notorious_hunt.py:57
 msgid "恶名狩猎"
-msgstr ""
+msgstr "Notorious Hunt"
 
 #. src/zzz_od/operation/compendium/notorious_hunt_move.py:36
 msgid "恶名狩猎战斗"
@@ -938,7 +938,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "恶拳与凶枪"
-msgstr ""
+msgstr "Fist and Gun"
 
 #. screen_info/hollow_zero_entry: 悬赏委托
 #. screen_info/lost_void_entry: 按钮-悬赏委托
@@ -971,7 +971,7 @@ msgstr ""
 #. screen_info/compendium_tactics: TAB-战术
 #. screen_info/compendium_training: TAB-战术
 msgid "战术"
-msgstr ""
+msgstr "Tactics"
 
 #. game_data/compendium_data.yml: mission_name
 #. screen_info/lost_void_entry_purge: 标题-战线肃清
@@ -1123,7 +1123,7 @@ msgstr ""
 #. screen_info/compendium_tactics: TAB-日常
 #. ... +1
 msgid "日常"
-msgstr ""
+msgstr "Errands"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "旧都列车"
@@ -1207,7 +1207,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "未知复合侵蚀体"
-msgstr ""
+msgstr "Unknown Corruption Complex"
 
 #. game_data/agent/ben.yml: agent_name
 msgid "本"
@@ -1219,7 +1219,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "机师与叛甲"
-msgstr ""
+msgstr "Pilot and the Rebel Mech"
 
 #. game_data/map_area.yml: tp_list
 msgid "机械维修区"
@@ -1320,7 +1320,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "汉斯·蓄能型"
-msgstr ""
+msgstr "Hans - Energized"
 
 #. game_data/coffee_data.yml: coffee_name
 msgid "沙罗特调"
@@ -1380,7 +1380,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "游侠与守卫"
-msgstr ""
+msgstr "Gunslinger vs Guardian"
 
 #. screen_info/suibian_temple_entry: 按钮-游历
 #. src/zzz_od/application/suibian_temple/operations/suibian_temple_adventure_squad.py:50
@@ -1455,15 +1455,15 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "牲鬼·凶魁愚者"
-msgstr ""
+msgstr "Sacrifice - Heretic Jester"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "牲鬼·卫律使者"
-msgstr ""
+msgstr "Sacrifice - Covenant Guardian"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "牲鬼·布林格"
-msgstr ""
+msgstr "Sacrifice - Bringer"
 
 #. src/zzz_od/hollow_zero/event/bamboo_merchant.py:42
 #. src/zzz_od/hollow_zero/event/bamboo_merchant.py:72
@@ -1486,15 +1486,15 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "猎人与忠犬"
-msgstr ""
+msgstr "Hunter and Hound"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "猎手与凶兽"
-msgstr ""
+msgstr "Hunter and Beast"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "猎血清道夫"
-msgstr ""
+msgstr "Sanguine Sweeper"
 
 #. game_data/agent/nekomata.yml: agent_name
 msgid "猫又"
@@ -1535,7 +1535,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "疯子与追随者"
-msgstr ""
+msgstr "Madman and Follower"
 
 #. src/zzz_od/operation/enter_game/switch_account.py:41
 msgid "登出"
@@ -1568,7 +1568,7 @@ msgstr ""
 #. screen_info/compendium_tactics: TAB-目标
 #. ... +1
 msgid "目标"
-msgstr ""
+msgstr "Primer"
 
 #. game_data/compendium_data.yml: mission_name
 #. screen_info/lost_void_entry_matrix_action: 标题-矩阵行动
@@ -1603,7 +1603,7 @@ msgstr ""
 #. screen_info/coffee_shop: 对话框确认
 #. ... +50
 msgid "确认"
-msgstr ""
+msgstr "Confirm"
 
 #. screen_info/item_processing_confirm: 标题-合成确认
 msgid "确认使用"
@@ -1620,7 +1620,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "祸首·通缉打手"
-msgstr ""
+msgstr "Troublemaker - Wanted Enforcer"
 
 #. src/zzz_od/hollow_zero/hollow_exit_by_menu.py:19
 msgid "离开空洞"
@@ -1628,23 +1628,23 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "秽息司祭"
-msgstr ""
+msgstr "Miasma Priest"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "秽息蚀者·阿瓦鲁斯"
-msgstr ""
+msgstr "Miasma Ravager - Avarus"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "秽息行者·蝎骸"
-msgstr ""
+msgstr "Miasma Walker - Scorpse"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "秽蚀·狛野真斗"
-msgstr ""
+msgstr "Miasmic Komano Manato"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "空域戒戍者"
-msgstr ""
+msgstr "Airspace Sentinel"
 
 #. game_data/coffee_data.yml: coffee_name
 msgid "空泡摩咔"
@@ -1783,7 +1783,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "色雷斯人"
-msgstr ""
+msgstr "Thracian"
 
 #. game_data/map_area.yml: tp_list
 msgid "艾玫尔中央公园"
@@ -1835,7 +1835,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "蛮横力士"
-msgstr ""
+msgstr "Rampant Brute"
 
 #. src/zzz_od/hollow_zero/event/bamboo_merchant.py:50
 #. src/zzz_od/hollow_zero/event/bamboo_merchant.py:64
@@ -1866,7 +1866,7 @@ msgstr ""
 #. screen_info/compendium_primer: TAB-训练
 #. ... +2
 msgid "训练"
-msgstr ""
+msgstr "Training"
 
 #. screen_info/battle_menu: 按钮-设置
 msgid "设置"
@@ -1874,7 +1874,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "诡步与重壁"
-msgstr ""
+msgstr "Deceits and Bulwarks"
 
 #. screen_info/lost_void_bangboo_store: 文本-详情
 #. screen_info/lost_void_choose_common: 文本-详情
@@ -1927,7 +1927,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "迅脊与裂爪"
-msgstr ""
+msgstr "Swiftspine and Splitclaw"
 
 #. game_data/map_area.yml: tp_list
 msgid "近海石礁"
@@ -1958,7 +1958,7 @@ msgstr ""
 #. game_data/compendium_data.yml: mission_type_name
 #. src/zzz_od/application/hollow_zero/lost_void/lost_void_app.py:128
 msgid "迷失之地"
-msgstr ""
+msgstr "Lost Void"
 
 #. game_data/map_area.yml: tp_list
 msgid "迷宫诡域"
@@ -2079,7 +2079,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "铁律与狂徒"
-msgstr ""
+msgstr "Iron Law and Outlaws"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "锋御"
@@ -2095,7 +2095,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "锐牙与钝斧"
-msgstr ""
+msgstr "Sharp Fang and Blunt Axe"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
@@ -2180,7 +2180,7 @@ msgstr ""
 #. game_data/coffee_data.yml: mission_type_name
 #. game_data/compendium_data.yml: mission_type_name
 msgid "音擎改装"
-msgstr ""
+msgstr "W-Engine Modification"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "音擎经验"
@@ -2240,11 +2240,11 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "高塔与巨炮"
-msgstr ""
+msgstr "Tower and Cannon"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "魇缚者·叶释渊"
-msgstr ""
+msgstr "Ye Shiyuan the Thrall"
 
 #. src/zzz_od/hollow_zero/event/bamboo_merchant.py:241
 #. src/zzz_od/hollow_zero/event/bamboo_merchant.py:68

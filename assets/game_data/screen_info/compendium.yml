@@ -35,7 +35,7 @@ area_list:
   pc_rect:
   - 498
   - 308
-  - 848
+  - 1300
   - 884
   text: ''
   lcs_percent: 0.5
@@ -91,7 +91,7 @@ area_list:
   pc_rect:
   - 429
   - 195
-  - 655
+  - 820
   - 303
   text: 奖励预览
   lcs_percent: 0.5
@@ -103,9 +103,9 @@ area_list:
 - area_name: 今日最大活跃度
   id_mark: false
   pc_rect:
-  - 417
+  - 390
   - 250
-  - 646
+  - 660
   - 320
   text: 今日最大活跃度
   lcs_percent: 0.5
