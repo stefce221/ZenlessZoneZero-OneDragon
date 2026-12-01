@@ -17,6 +17,8 @@ _ALTERNATIVE_SEPARATOR: str = '|'
 _LATIN_MIN_LCS_PERCENT: float = 0.7
 # 非中文时 difflib 相似度的最低要求 英文单词之间容易凑出相同字母 0.6 会把 Trial 认成 Thracian
 _LATIN_MIN_DIFFLIB_CUTOFF: float = 0.75
+_CJK_PATTERN = re.compile(r'[一-鿿]')
+_LATIN_CHAR_PATTERN = re.compile(r'[A-Za-z0-9]')
 
 
 def _is_latin_mode() -> bool:
@@ -38,9 +40,22 @@ def normalize_for_match(s: str | None) -> str:
     """
     if s is None:
         return ''
-    if not _is_latin_mode() or with_chinese(s):
+    if not _is_latin_mode() or _is_mostly_chinese(s):
         return s
-    return _NON_WORD_PATTERN.sub('', s.casefold())
+    # 英文文本里夹着的个别中文字符 多是图标被 OCR 认成了汉字（例如 'Armorer Synergy Test 公'） 去掉后再比较
+    return _NON_WORD_PATTERN.sub('', _CJK_PATTERN.sub('', s.casefold()))
+
+
+def _is_mostly_chinese(s: str) -> bool:
+    """
+    文本是否以中文为主 中文字符不少于英文字母和数字时算以中文为主
+    以中文为主的文本（例如缺少翻译时回退的中文）保持原样 不会和英文匹配上
+    """
+    cjk_cnt = len(_CJK_PATTERN.findall(s))
+    if cjk_cnt == 0:
+        return False
+    latin_cnt = len(_LATIN_CHAR_PATTERN.findall(s))
+    return cjk_cnt >= latin_cnt
 
 
 def _normalize_list(word_list: list[str]) -> list[str]:

@@ -1,9 +1,9 @@
-from typing import Optional
 
 from one_dragon.base.geometry.point import Point
+from one_dragon.base.geometry.rectangle import Rect
 from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
-from one_dragon.utils import cv2_utils, str_utils
+from one_dragon.utils import i18_utils, str_utils
 from one_dragon.utils.i18_utils import gt
 from zzz_od.context.zzz_context import ZContext
 from zzz_od.operation.zzz_operation import ZOperation
@@ -33,12 +33,15 @@ class CompendiumChooseCategory(ZOperation):
         area = self.ctx.screen_loader.get_area('快捷手册', '分类列表')
 
         target_point: Point | None = None
-        ocr_results = self.ctx.ocr.crop_and_run_ocr(self.last_screenshot, area.rect, merge_line_distance=40)
-        for ocr_result, mrl in ocr_results.items():
-            if mrl.max is None:
-                continue
+        if i18_utils.get_game_lang() == 'zh':
+            ocr_results = self.ctx.ocr.crop_and_run_ocr(self.last_screenshot, area.rect, merge_line_distance=40)
+            candidates = [(ocr_result, area.left_top + mrl.max.center)
+                          for ocr_result, mrl in ocr_results.items() if mrl.max is not None]
+        else:
+            candidates = self._get_wrapped_line_candidates(area.rect)
+        for ocr_result, point in candidates:
             if str_utils.find_by_lcs(gt(self.category_name, 'game'), ocr_result, percent=0.5):
-                target_point = area.left_top + mrl.max.center
+                target_point = point
                 break
 
         if target_point is None:
@@ -46,6 +49,28 @@ class CompendiumChooseCategory(ZOperation):
 
         self.ctx.controller.click(target_point)
         return self.round_success(wait=1)
+
+    def _get_wrapped_line_candidates(self, rect: Rect) -> list[tuple[str, Point]]:
+        """
+        英文分类名会折成两行 按 40 像素合并会把相邻分类粘在一起
+        这里每一行单独作为候选 再把每一行和正下方紧挨的一行拼起来作为候选
+        :return: (文本, 点击位置) 列表
+        """
+        line_list = self.ctx.ocr_service.get_ocr_result_list(self.last_screenshot, rect=rect, crop_first=False)
+        line_list = sorted(line_list, key=lambda mr: (mr.y, mr.x))
+        # 单行候选全部排在拼接候选前面：英文按整词匹配 拼接文本里包含下一行的分类名
+        # 如果拼接候选先比较 选下面的分类时会点到上面那一行
+        candidates: list[tuple[str, Point]] = [(line.data, line.center) for line in line_list]
+        for idx, line in enumerate(line_list):
+            for below in line_list[idx + 1:]:
+                gap = below.y - (line.y + line.h)
+                if gap > line.h:
+                    break
+                overlap = min(line.x + line.w, below.x + below.w) - max(line.x, below.x)
+                if gap >= -line.h // 2 and overlap >= min(line.w, below.w) * 0.5:
+                    candidates.append((f'{line.data} {below.data}', line.center))
+                    break
+        return candidates
 
 
 def __debug():

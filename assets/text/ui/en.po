@@ -763,3 +763,6 @@ msgstr "Restart script for changes to take effect"
 
 msgid "区域"
 msgstr "Area"
+
+msgid "代理人方案培养"
+msgstr "Training Target"

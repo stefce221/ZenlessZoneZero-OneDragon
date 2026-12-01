@@ -384,7 +384,7 @@ msgstr "Sixth Street Station"
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "共鸣测试"
-msgstr ""
+msgstr "Resonance Test"
 
 #. src/zzz_od/hollow_zero/event/critical_stage.py:25
 msgid "关键进展"
@@ -405,7 +405,7 @@ msgstr ""
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "冰结测试"
-msgstr ""
+msgstr "Icing Test"
 
 #. screen_info/combat_simulation: 出战
 #. screen_info/common_deploy: 按钮-出战
@@ -423,12 +423,12 @@ msgstr ""
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "击破振膜试验"
-msgstr ""
+msgstr "Stun Diaphragm Test"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "击破演练"
-msgstr ""
+msgstr "Stun Drill"
 
 #. screen_info/lost_void_battle_fail: 按钮-分析
 msgid "分析"
@@ -437,7 +437,7 @@ msgstr ""
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "刚性测试"
-msgstr ""
+msgstr "Rigidity Test"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "初生死路屠夫"
@@ -515,7 +515,7 @@ msgstr "Area Patrol"
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "升温测试"
-msgstr ""
+msgstr "Heating Test"
 
 #. game_data/map_area.yml: tp_list
 msgid "危局强袭战"
@@ -615,11 +615,11 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_name
 msgid "命破共鸣试验"
-msgstr ""
+msgstr "Rupture Resonator Test"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "命破演练"
-msgstr ""
+msgstr "Rupture Drill"
 
 #. game_data/map_area.yml: tp_list
 msgid "咖啡店"
@@ -831,12 +831,12 @@ msgstr ""
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "异常演练"
-msgstr ""
+msgstr "Anomaly Drill"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "异常磁体试验"
-msgstr ""
+msgstr "Anomaly Magnet Test"
 
 #. game_data/compendium_data.yml: category_name
 #. src/zzz_od/application/shiyu_defense/shiyu_defense_battle.py:37
@@ -850,12 +850,12 @@ msgstr ""
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "强攻极片试验"
-msgstr ""
+msgstr "Attack Polarizer Test"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "强攻演练"
-msgstr ""
+msgstr "Attack Drill"
 
 #. screen_info/notorious_hunt: 当期剩余奖励次数
 msgid "当期剩余奖励次数"
@@ -1062,12 +1062,12 @@ msgstr ""
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "支援分频试验"
-msgstr ""
+msgstr "Support Frequency Splitter Test"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "支援演练"
-msgstr ""
+msgstr "Support Drill"
 
 #. game_data/map_area.yml: tp_list
 msgid "改装店"
@@ -1245,7 +1245,7 @@ msgstr ""
 #. game_data/compendium_data.yml: mission_type_name
 #. src/zzz_od/application/hollow_zero/withered_domain/withered_domain_app.py:135
 msgid "枯萎之都"
-msgstr ""
+msgstr "Withered Domain"
 
 #. game_data/map_area.yml: tp_list
 msgid "柜台"
@@ -1515,7 +1515,7 @@ msgstr "Koleda"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "琢光测试"
-msgstr ""
+msgstr "Light Tuning Test"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "电属性"
@@ -1528,7 +1528,7 @@ msgstr "Cinema"
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "电流测试"
-msgstr ""
+msgstr "Current Test"
 
 #. game_data/map_area.yml: tp_list
 msgid "电玩店"
@@ -1575,7 +1575,7 @@ msgstr "Primer"
 #. screen_info/lost_void_entry_matrix_action: 标题-矩阵行动
 #. screen_info/lost_void_entry_periodic: 区域-矩阵行动
 msgid "矩阵行动"
-msgstr ""
+msgstr "Operation Matrix"
 
 #. game_data/map_area.yml: tp_list
 msgid "研发中心"
@@ -1756,27 +1756,27 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_name
 msgid "自定义卡组1"
-msgstr ""
+msgstr "Customized Deck 1"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "自定义卡组2"
-msgstr ""
+msgstr "Customized Deck 2"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "自定义卡组3"
-msgstr ""
+msgstr "Customized Deck 3"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "自定义卡组4"
-msgstr ""
+msgstr "Customized Deck 4"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "自定义卡组5"
-msgstr ""
+msgstr "Customized Deck 5"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "自定义模板"
-msgstr ""
+msgstr "Custom"
 
 #. src/zzz_od/application/intel_board/intel_board_app.py:248
 msgid "至少选择1位代理人出战"
@@ -2088,11 +2088,11 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_name
 msgid "锋御演练"
-msgstr ""
+msgstr "Armorer Drill"
 
 #. game_data/compendium_data.yml: mission_name
 msgid "锋御耦合试验"
-msgstr ""
+msgstr "Armorer Synergy Test"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "锐牙与钝斧"
@@ -2118,12 +2118,12 @@ msgstr ""
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "防护演练"
-msgstr ""
+msgstr "Defense Drill"
 
 #. game_data/coffee_data.yml: mission_name
 #. game_data/compendium_data.yml: mission_name
 msgid "防护音圈试验"
-msgstr ""
+msgstr "Defense Coil Test"
 
 #. game_data/map_area.yml: tp_list
 msgid "阿朔"
@@ -2160,7 +2160,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: category_name
 msgid "零号空洞"
-msgstr ""
+msgstr "Hollow Zero"
 
 #. game_data/agent/lucy.yml: agent_name
 msgid "露西"
@@ -2204,7 +2204,7 @@ msgstr ""
 
 #. game_data/compendium_data.yml: mission_name
 msgid "风切测试"
-msgstr ""
+msgstr "Gale Test"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "风属性"
