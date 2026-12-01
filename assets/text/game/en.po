@@ -916,7 +916,7 @@ msgstr ""
 
 #. screen_info/restore_charge: 标题-恢复电量
 msgid "恢复电量"
-msgstr ""
+msgstr "Restore Battery Charge"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "恶名·杜拉罕"

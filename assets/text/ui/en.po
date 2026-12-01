@@ -766,3 +766,72 @@ msgstr "Area"
 
 msgid "代理人方案培养"
 msgstr "Training Target"
+
+msgid "专属配队-艾莲"
+msgstr "Dedicated Team - Ellen"
+
+msgid "专属配队-莱卡恩"
+msgstr "Dedicated Team - Lycaon"
+
+msgid "专属配队-莱特"
+msgstr "Dedicated Team - Lighter"
+
+msgid "全配队通用"
+msgstr "Universal (All Teams)"
+
+msgid "击破站场-强攻速切"
+msgstr "Stun On-Field - Attack Quick Swap"
+
+msgid "异常站场-强攻速切"
+msgstr "Anomaly On-Field - Attack Quick Swap"
+
+msgid "强攻站场-击破支援速切"
+msgstr "Attack On-Field - Stun/Support Quick Swap"
+
+msgid "自动守护"
+msgstr "Auto Guard"
+
+msgid "切换角色-下一个"
+msgstr "Switch Agent - Next"
+
+msgid "切换角色-强攻"
+msgstr "Switch Agent - Attack"
+
+msgid "智能格挡"
+msgstr "Smart Parry"
+
+msgid "本-格挡"
+msgstr "Ben - Parry"
+
+msgid "闪A切下一个"
+msgstr "Dodge, Attack, Switch Next"
+
+msgid "闪A切强攻"
+msgstr "Dodge, Attack, Switch to Attack"
+
+msgid "默认-专属空洞-简"
+msgstr "Default - Dedicated Hollow - Jane"
+
+msgid "默认-专属空洞-艾莲"
+msgstr "Default - Dedicated Hollow - Ellen"
+
+msgid "默认-以太"
+msgstr "Default - Ether"
+
+msgid "异常·击破"
+msgstr "Anomaly · Stun"
+
+msgid "成就-空洞金融大亨"
+msgstr "Achievement - Hollow Tycoon"
+
+msgid "终结"
+msgstr "Ultimate"
+
+msgid "绝境"
+msgstr "Last Stand"
+
+msgid "默认-成就模式"
+msgstr "Default - Achievement Mode"
+
+msgid "真拿命验收"
+msgstr "Life-or-Death Test"

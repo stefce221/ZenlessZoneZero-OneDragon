@@ -8368,10 +8368,10 @@
   - area_name: 标题-恢复电量
     id_mark: true
     pc_rect:
-    - 824
-    - 348
-    - 1076
-    - 390
+    - 700
+    - 345
+    - 1220
+    - 395
     text: 恢复电量
     lcs_percent: 0.5
     template_sub_dir: ''
