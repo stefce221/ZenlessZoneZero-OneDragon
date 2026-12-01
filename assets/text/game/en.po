@@ -324,7 +324,7 @@ msgstr ""
 
 #. screen_info/battle: 战斗结果-倒带
 msgid "倒带"
-msgstr ""
+msgstr "Rewind"
 
 #. screen_info/inter_knot: 按钮-停止追踪
 msgid "停止追踪"
@@ -504,7 +504,7 @@ msgstr "Remaining rewards"
 
 #. screen_info/common_screen: 左上角-区域
 msgid "区域"
-msgstr ""
+msgstr "City"
 
 #. game_data/coffee_data.yml: category_name
 #. game_data/compendium_data.yml: category_name
@@ -955,7 +955,7 @@ msgstr ""
 
 #. screen_info/battle_menu: 按钮-战况
 msgid "战况"
-msgstr ""
+msgstr "Combat Details"
 
 #. screen_info/shiyu_defense: 战报
 msgid "战报"
@@ -1053,7 +1053,7 @@ msgstr ""
 #. screen_info/lost_void_battle_fail: 按钮-撤退
 #. screen_info/shiyu_defense: 战斗结束-撤退
 msgid "撤退"
-msgstr ""
+msgstr "Retreat"
 
 #. game_data/compendium_data.yml: mission_name_display
 msgid "支援"
@@ -1871,7 +1871,7 @@ msgstr "Training"
 
 #. screen_info/battle_menu: 按钮-设置
 msgid "设置"
-msgstr ""
+msgstr "Options"
 
 #. game_data/compendium_data.yml: mission_type_name
 msgid "诡步与重壁"
@@ -1974,7 +1974,7 @@ msgstr ""
 #. screen_info/notorious_hunt: 挑战结果-退出
 #. screen_info/shiyu_defense: 战斗结束-退出
 msgid "退出"
-msgstr ""
+msgstr "Exit"
 
 #. screen_info/enter_game: 退出登录-保留登录记录
 msgid "退出并保留登录记录"
@@ -1989,7 +1989,7 @@ msgstr ""
 #. screen_info/notorious_hunt: 退出战斗
 #. screen_info/shiyu_defense: 退出战斗
 msgid "退出战斗"
-msgstr ""
+msgstr "Exit Combat"
 
 #. screen_info/enter_game: 标题-退出登录
 msgid "退出登录"
@@ -2063,7 +2063,7 @@ msgstr ""
 #. screen_info/battle_menu: 按钮-重新开始
 #. screen_info/notorious_hunt: 重新开始
 msgid "重新开始"
-msgstr ""
+msgstr "Restart"
 
 #. screen_info/shiyu_defense_select_3: 重置全部
 #. src/zzz_od/application/intel_board/intel_board_app.py:116
